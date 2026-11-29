@@ -7702,7 +7702,7 @@ END
 START
 Japanese RTK
 Keyword: throw
-Clue:
+Clue: careful, story features a later keyword
 Kanji: 投
 Story: A dart is a _missile_ you can **throw** with your _fingers_.
 Note: introduces the non-jōyō kanji primitive 殳 meaning _missile_ - the (very non-Heisig) origin is a hand (又) holding a shaft or implement (⼏).
@@ -9027,7 +9027,7 @@ END
 START
 Japanese RTK
 Keyword: ridicule
-Clue:
+Clue: not DERISION
 Kanji: 慢
 Story: One look at the _mandala_ I'd hung up to improve my _state of mind_ and his **ridicule** began.
 Note: introduces the non-jōyō kanji 曼 meaning _mandala_ (no good story - _sun_, _eye_ and _crotch_).
@@ -12492,7 +12492,7 @@ Japanese RTK
 Keyword: lie down
 Clue: not _reclining_ or _lie_
 Kanji: 寝
-Story: His _french maid_ was as slow as a _turtle_, but happy to **lie down** with him on every bed in the _house_.
+Story: His _french maid_ is as slow as a _turtle_, but happy to **lie down** with him on every bed in the _house_.
 Note:
 <!--ID: 1795636837108-->
 END
@@ -13186,4 +13186,207 @@ Kanji: 乏
 Story: _Zorro's_ path to **destitution** started with a single _drop_ of wine.
 Note:
 <!--ID: 1795902050886-->
+END
+
+START
+Japanese RTK
+Keyword: turf
+Clue:
+Kanji: 芝
+Story: _Zorro_ planted some _flowers_ and carved his 之 into the **turf** beside them.
+Note:
+<!--ID: 1795973313453-->
+END
+
+START
+Japanese RTK
+Keyword: negative
+Clue: no story, not NEGATE
+Kanji: 不
+Story: [no story - _ceiling_, _Mr. T_ and _drop_, arrow pointing at a minus/negative sign]
+Note:
+<!--ID: 1795973313460-->
+END
+
+START
+Japanese RTK
+Keyword: negate
+Clue: not NEGATIVE
+Kanji: 否
+Story: He feels his role is to open his _mouth_ and **negate** every positive with a _negative_.
+Note:
+<!--ID: 1795973313463-->
+END
+
+START
+Japanese RTK
+Keyword: cupfuls
+Clue:
+Kanji: 杯
+Story: The talking _tree_ is always _negative_ in the morning until he's had a few **cupfuls** of coffee.
+Note: in British English, we have spoonfuls, but cups aren't a standard measure, so cupful is valid, but doesn't get as much use.
+<!--ID: 1795973313466-->
+END
+
+START
+Japanese RTK
+Keyword: dart
+Clue: not THROW
+Kanji: 矢
+Story: Zeus ran out of lightning bolts, so now **darts** fall like _drops_ from the _heavens_ instead.
+Note: cf. 矢 with HEAVENS (天), LOSE (失) and NOON/*horse* (午)
+<!--ID: 1795973313468-->
+END
+
+START
+Japanese RTK
+Keyword: rectify
+Clue:
+Kanji: 矯
+Story: I fell for a fallen _angel_, and Cupid had to **rectify** his mistake with another _dart_.
+Note: cf. BRIDGE (橋).
+<!--ID: 1795973313471-->
+END
+
+START
+Japanese RTK
+Keyword: tribe
+Clue:
+Kanji: 族
+Story: The **tribe** has its own distinctive _banner_ and a large stock of poison _darts_.
+Note:
+<!--ID: 1795973313474-->
+END
+
+START
+Japanese RTK
+Keyword: know
+Clue:
+Kanji: 知
+Story: If you **know** the answers, they fly from your _mouth_ like _darts_.
+Note:
+<!--ID: 1795973313476-->
+END
+
+START
+Japanese RTK
+Keyword: wisdom
+Clue:
+Kanji: 智
+Story: Each _day_ I _know_ a little more, and that's the path to **wisdom**.
+Note:
+<!--ID: 1795973313478-->
+END
+
+START
+Japanese RTK
+Keyword: shove
+Clue:
+Kanji: 挨
+Story: He deliberately **shoved** my _elbow_ as the _dart_ was leaving my _fingers_.
+Note:
+<!--ID: 1795973313480-->
+END
+
+START
+Japanese RTK
+Keyword: halberd
+Clue: no story
+Kanji: 矛
+Story: [no story - Mao (マオ) beheaded with **halberd**, person carrying **halberd** on shoulder]
+Note: careful, this is not 子 with an additional stroke, it's マ, 乛, 亅 and then ノ.
+Cf. BEFOREHAND (予).
+Halberd - ax head and spike at the end of a long spear shaft.
+Mao's name is written as in Chinese as 毛沢東, not with katakana (though different simplification approaches mean it's 毛泽东 in mainland China).
+<!--ID: 1795973313482-->
+END
+
+START
+Japanese RTK
+Keyword: tender
+Clue:
+Kanji: 柔
+Story: He grew **tender** with age and hung up his _halberd_ on a _tree_, all too aware of all the children he'd orphaned.
+Note:
+<!--ID: 1795973313484-->
+END
+
+START
+Japanese RTK
+Keyword: task
+Clue:
+Kanji: 務
+Story: The _taskmaster_ prodded me with his _halberd_ until I put more _muscle_ into the **task**.
+Note:
+<!--ID: 1795973313487-->
+END
+
+START
+Japanese RTK
+Keyword: fog
+Clue: not _mist_
+Kanji: 霧
+Story: **Fog** is just _rain_ that gave up halfway through its _task_.
+Note:
+<!--ID: 1795973313489-->
+END
+
+START
+Japanese RTK
+Keyword: squad
+Clue:
+Kanji: 班
+Story: A **squad** with _spears_ stood between the _two kings_ during the peace talks.
+Note: introduces the kanji component (a _drop_ and ノ) meaning _spear_. It looks like the left of 州, but 州 really is 川 plus dots whereas this comes from _saber_ (刂).
+<!--ID: 1795973313491-->
+END
+
+START
+Japanese RTK
+Keyword: homecoming
+Clue:
+Kanji: 帰
+Story: On the female warrior's **homecoming**, her husband took her _spear_ and handed her a _broom_ and _apron_.
+Note: cf. LADY (婦).
+<!--ID: 1795973313494-->
+END
+
+START
+Japanese RTK
+Keyword: bow
+Clue: no story
+Kanji: 弓
+Story: [no story - pictograph of a compound bow]
+Note: stroke-wise like 己, but the third stroke continues downward.
+<!--ID: 1795973313496-->
+END
+
+START
+Japanese RTK
+Keyword: pull
+Clue:
+Kanji: 引
+Story: Out of arrows, I **pulled** back my _bow_ and let fly with Granddad's _walking stick_.
+Note: PULL (引) and CONDOLENCES (弔) feature the same components.
+<!--ID: 1795973313498-->
+END
+
+START
+Japanese RTK
+Keyword: condolences
+Clue:
+Kanji: 弔
+Story: I was soon guiltily accepting **condolences**, having fired Granddad's _walking stick_ from my _bow_ just before his fatal fall.
+Note: PULL (引) and CONDOLENCES (弔) feature the same components.
+<!--ID: 1795973313500-->
+END
+
+START
+Japanese RTK
+Keyword: vast
+Clue:
+Kanji: 弘
+Story: The arrow flew a **vast** distance when I pulled back my _bow_ until I heard my _elbow_ crack.
+Note:
+<!--ID: 1795973313502-->
 END
