@@ -8,6 +8,7 @@
 
 # --- deck / RTK / Japanese jargon ---
 anki
+cjkvi
 daiji
 decameron
 gejun
@@ -82,6 +83,7 @@ sauron
 shinjuku
 schwester
 slytherin
+sotheby
 tse
 tung
 valser

@@ -4529,10 +4529,10 @@ END
 START
 Japanese RTK
 Keyword: revolve
-Clue:
+Clue: not ROTATION, think turning, not circling
 Kanji: 転
 Story: He got into his _car_, and as the wheels started to **revolve**, they kicked up a _rising cloud_ of debris on the dusty trail.
-Note: introduce the non-jōyō kanji 云 meaning _rising cloud_.
+Note: introduces the non-jōyō kanji 云 meaning _rising cloud_.
 <!--ID: 1786893695753-->
 END
 
@@ -4672,7 +4672,7 @@ END
 START
 Japanese RTK
 Keyword: cry
-Clue:
+Clue: not TEARS
 Kanji: 泣
 Story: I was **crying** so much I couldn't _stand up_ and the _water_ pooled around my feet.
 Note:
@@ -7715,7 +7715,9 @@ Keyword: drown
 Clue: not DROWNING
 Kanji: 没
 Story: The _water missile_ (torpedo) hit the ship causing the entire crew to **drown**.
-Note: this isn't popular on Koohii as DROWNING (溺) is also a keyword.
+Note: DROWNING (溺) should probably have the DROWN keyword, 溺れる is the verb to drown.
+And there's SINK (沈) and 沈む is the verb to sink.
+Whereas 没 lends a "go under" sense to compounds, as in 日没 (sunset), 水没 (submerged), 没落 (ruin) and 没年 (year of death).
 <!--ID: 1791049708172-->
 END
 
@@ -8038,10 +8040,10 @@ END
 START
 Japanese RTK
 Keyword: impart
-Clue:
+Clue: not BESTOW, GRANT or GIVE
 Kanji: 授
 Story: On the Sistine Chapel ceiling, God stretches out his _finger_ to **impart** the spark of life, and Adam lolls there, barely bothering to _accept_ it.
-Note:
+Note: don't mix up BESTOW (与), IMPART (授), GRANT (賜) or GIVE (呉).
 <!--ID: 1791127019100-->
 END
 
@@ -10104,10 +10106,10 @@ END
 START
 Japanese RTK
 Keyword: number
-Clue:
+Clue: not NO.
 Kanji: 数
 Story: The _taskmaster_ puts a **number** on each sack of _rice_ that the _women_ carry in from the fields.
-Note:
+Note: don't mix up with NO. (第).
 <!--ID: 1792525898195-->
 END
 
@@ -11122,10 +11124,10 @@ END
 START
 Japanese RTK
 Keyword: rot
-Clue:
+Clue: not DECAY
 Kanji: 腐
 Story: The _meat_ in every bin began to **rot** when the _municipality's_ bin men went on strike.
-Note:
+Note: don't mix up with DECAY (朽).
 <!--ID: 1793478759089-->
 END
 
@@ -11396,7 +11398,7 @@ END
 START
 Japanese RTK
 Keyword: rotation
-Clue:
+Clue: not REVOLVE, think circling, not turning
 Kanji: 旋
 Story: The _zoo's banner_ shows a smiling tiger, the real one is on his thousandth sad **rotation** of his cage.
 Note:
@@ -11457,10 +11459,10 @@ END
 START
 Japanese RTK
 Keyword: grant
-Clue:
+Clue: not BESTOW, IMPART or GIVE
 Kanji: 賜
 Story: Once the research **grant** comes in, spending the _clams_ is the _easy_ part.
-Note:
+Note: don't mix up BESTOW (与), IMPART (授), GRANT (賜) or GIVE (呉).
 <!--ID: 1794946686379-->
 END
 
@@ -12720,7 +12722,7 @@ Japanese RTK
 Keyword: tooth
 Clue:
 Kanji: 歯
-Story: _Stop_ using a _shovel_ for _rice_, you'll break a **tooth**, chopsticks work far better.
+Story: _Stop_ eating _rice_ with a _shovel_, you'll break a **tooth**, chopsticks work far better.
 Note:
 <!--ID: 1795731600457-->
 END
@@ -13389,4 +13391,213 @@ Kanji: 弘
 Story: The arrow flew a **vast** distance when I pulled back my _bow_ until I heard my _elbow_ crack.
 Note:
 <!--ID: 1795973313502-->
+END
+
+START
+Japanese RTK
+Keyword: strong
+Clue:
+Kanji: 強
+Story: Any _insect_ that can fly such _vast_ distances must be very **strong**.
+Note: the _elbow_ (厶) of VAST (弘) has been squashed upward by the INSECT (虫).
+<!--ID: 1796164925153-->
+END
+
+START
+Japanese RTK
+Keyword: more and more
+Clue:
+Kanji: 弥
+Story: Each day the _little_ boy _lies_ in the grass with his _bow_ and picks off **more and more** pigeons.
+Note: 弥 and APPELLATION (称) feature 尓, but it's a simplification of completely different components in each, 爾 in 弥 and 爯 in 称
+<!--ID: 1796164925161-->
+END
+
+START
+Japanese RTK
+Keyword: weak
+Clue:
+Kanji: 弱
+Story: My two _bows_ froze in the _ice_, and now they're as **weak** as _feathers_.
+Note: it's not FEATHERS (羽) in 弱, both just contain 冫 doubled to reinforce the idea of soft.
+<!--ID: 1796164925166-->
+END
+
+START
+Japanese RTK
+Keyword: drowning
+Clue: not DROWN
+Kanji: 溺
+Story: In the _water_, it's always the _weak_ who end up **drowning**.
+Note: don't mix up with DROWN (没).
+溺 is overwhelmed/swallowed up (by water or emotion).
+溺 should have the drown keyword, DROWN (没) should be "go under" and SINK (沈) is fine as it is.
+See the DROWN note for more.
+<!--ID: 1796164925169-->
+END
+
+START
+Japanese RTK
+Keyword: seethe
+Clue:
+Kanji: 沸
+Story: I **seethed** at the _water_ bill, all covered in _dollar signs_.
+Note: introduces the hyōgai kanji primitive 弗 meaning _dollar sign_, which becomes CONDOLENCES (弔) + ノ when below as in 弟 (it's like the 丿 of 弗 loses its top half).
+<!--ID: 1796164925178-->
+END
+
+START
+Japanese RTK
+Keyword: expense
+Clue:
+Kanji: 費
+Story: Whatever follows the _dollar sign_ on a receipt is _money_ I can claim as an **expense**.
+Note:
+<!--ID: 1796164925194-->
+END
+
+START
+Japanese RTK
+Keyword: No.
+Clue: not NUMBER
+Kanji: 第
+Story: The bids for Sotheby's lot **No.** 12, a famous _bamboo_ carving, were covered in _dollar signs_.
+Note: don't mix up with NUMBER (数).
+<!--ID: 1796164925211-->
+END
+
+START
+Japanese RTK
+Keyword: younger brother
+Clue:
+Kanji: 弟
+Story: My **younger brother** thinks his silly tattoo of a red _dollar sign_ with _horns_ is cool.
+Note:
+<!--ID: 1796164925227-->
+END
+
+START
+Japanese RTK
+Keyword: adroit
+Clue:
+Kanji: 巧
+Story: An **adroit** poacher must have mastered the _craft_ of setting a _snare_.
+Note: introduces the rare kanji 丂 (a horizontal and half a BOW (弓)) meaning _snare_.
+Adroit - "deft and quick-witted, especially in tricky situations."
+<!--ID: 1796164925244-->
+END
+
+START
+Japanese RTK
+Keyword: nickname
+Clue:
+Kanji: 号
+Story: Any fox that can chew through my _snare_ with his _mouth_ deserves the **nickname** Houdini.
+Note:
+<!--ID: 1796164925261-->
+END
+
+START
+Japanese RTK
+Keyword: decay
+Clue: not ROT
+Kanji: 朽
+Story: The rabbit caught in my _snare_ at the foot of the _tree_ had **decayed** to fur and bone by the time I remembered to check it.
+Note: don't mix up with ROT (腐).
+<!--ID: 1796164925278-->
+END
+
+START
+Japanese RTK
+Keyword: boast
+Clue:
+Kanji: 誇
+Story: Not a _word_ of the poacher's **boast** is true, his _snare_ never caught a _St. Bernard_ as tall as the _ceiling_.
+Note:
+<!--ID: 1796164925295-->
+END
+
+START
+Japanese RTK
+Keyword: chin
+Clue:
+Kanji: 顎
+Story: The poacher hung the rabbit by its _head_ from his _ceiling_, the _snare_ still tight under its **chin**, dinner for the _two mouths_ at his table.
+Note: Koohii users note that the rare kanji 咢 on the left looks like a crocodile.
+<!--ID: 1796164925312-->
+END
+
+START
+Japanese RTK
+Keyword: dirty
+Clue:
+Kanji: 汚
+Story: I waded into the **dirty** river _water_ to check my _two snares_.
+Note: stroke-wise, it's ⺡, 二 and the last stroke of BOW (弓).
+<!--ID: 1796164925328-->
+END
+
+START
+Japanese RTK
+Keyword: bestow
+Clue: not IMPART, GRANT or GIVE
+Kanji: 与
+Story: A fortune was **bestowed** on the shepherd boy who killed the rebel leader with _one_ stone from his _slingshot_.
+Note: introduces the pseudo component (与 minus the 一) meaning _slingshot_ (we never use it again, so it's got limited value).
+Stroke-wise, it's the top 一, the last stroke of BOW (弓) and then 一
+Don't mix up BESTOW (与), IMPART (授), GRANT (賜) or GIVE (呉).
+<!--ID: 1796164925345-->
+END
+
+START
+Japanese RTK
+Keyword: copy
+Clue:
+Kanji: 写
+Story: The _crown bestowed_ on the beauty queen is just a cheap **copy**.
+Note:
+<!--ID: 1796164925361-->
+END
+
+START
+Japanese RTK
+Keyword: somebody
+Clue: no real components
+Kanji: 身
+Story: He thinks he's a **somebody** and looks down his _nose_ at the nobodies.
+Note: a strange beast; 自 but with the bottom of 耳 (but without the right overshoot), the hook of 月 and a slashing ノ
+In cjkvi-ids, it's just a sequence of strokes, not even 自 is seen as a component. Ditto Jisho - it's a radical in its own right (though not of any jōyō kanji).
+<!--ID: 1796164925378-->
+END
+
+START
+Japanese RTK
+Keyword: shoot
+Clue: to shoot
+Kanji: 射
+Story: _Somebody_ put _glue_ on my toilet seat, so I **shot** him!
+Note: MEASUREMENT (寸) rather than SOMEBODY (身) is the radical (see 身 note about it being a radical).
+<!--ID: 1796164925395-->
+END
+
+START
+Japanese RTK
+Keyword: apologize
+Clue:
+Kanji: 謝
+Story: Unless you take back those _words_ and **apologize**, I'll _shoot_ you.
+Note:
+<!--ID: 1796164925412-->
+END
+
+START
+Japanese RTK
+Keyword: old man
+Clue: not VENERABLE OLD MAN
+Kanji: 老
+Story: The **old man** has been fed with a _spoon_ ever since his _stroke_ while digging up the _soil_.
+Note: as a primitive the 匕 is dropped, leaving the component 耂 (but still meaning **old man**).
+Stroke-wise it's 土, ノ and then 匕
+Don't mix up with VENERABLE OLD MAN (翁).
+<!--ID: 1796164925428-->
 END
