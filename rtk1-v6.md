@@ -134,7 +134,7 @@ END
 START
 Japanese RTK
 Keyword: rice field
-Clue:
+Clue: no story
 Kanji: 田
 Story: [no story]
 Note: primitive meaning _rice field_ or occasionally _brains_.
@@ -2297,10 +2297,11 @@ END
 START
 Japanese RTK
 Keyword: parch
-Clue:
+Clue: not THIRST
 Kanji: 燥
 Story: It's been so **parched** recently, that my _wooden furniture_ spontaneously went up in _flames_.
 Note: it's not a Heisig primitive, but the _goods_ and _tree_ bit appear in a few characters, so give them the meaning _furniture_ (_wooden goods_).
+Don't mix up with THIRST (渇).
 <!--ID: 1785789335532-->
 END
 
@@ -4783,10 +4784,10 @@ END
 START
 Japanese RTK
 Keyword: drip
-Clue:
+Clue: not LEAK
 Kanji: 滴
 Story: _Water_ **drips** continuously from the cracks in the _antique_ vase.
-Note:
+Note: don't mix up with LEAK (漏).
 <!--ID: 1787001529046-->
 END
 
@@ -4925,11 +4926,12 @@ END
 START
 Japanese RTK
 Keyword: thirst
-Clue:
+Clue: not PARCH
 Kanji: 渇
 Story: The muchacho enjoying his _siesta_ cries out that he's **thirsty**, so you turn a _water_ hose on him!
 Note: introduces the non-kanji primitive (the right side of 渇) meaning _siesta_ (a little man sitting in shade sheltered from the midday sun).
 Cf. AROMA (匂).
+Don't mix up with PARCH (燥).
 <!--ID: 1787089331936-->
 END
 
@@ -6101,10 +6103,10 @@ END
 START
 Japanese RTK
 Keyword: miscellaneous
-Clue:
+Clue: not VARIOUS
 Kanji: 雑
 Story: _Nine wooden turkeys_ were among the **miscellaneous** items at the lost and found.
-Note:
+Note: don't mix up with VARIOUS (諸).
 <!--ID: 1787857655613-->
 END
 
@@ -6131,10 +6133,10 @@ END
 START
 Japanese RTK
 Keyword: stirred up
-Clue:
+Clue: not SCATTER
 Kanji: 奮
 Story: The _St. Bernard_ **stirred up** a flock of _turkeys_. Catching one, he split its head open and its _brains_ spilled onto the rice _field_.
-Note:
+Note: don't mix up with SCATTER (散).
 <!--ID: 1787857655616-->
 END
 
@@ -9553,7 +9555,7 @@ Keyword: junior
 Clue:
 Kanji: 徒
 Story: "Where you _going_, **junior**?" asked the old man, "no need to _run_, you'll still get there in the end!"
-Note:
+Note: I mix up the stories for JUNIOR (徒) and HURRY (急).
 <!--ID: 1792246782488-->
 END
 
@@ -9993,7 +9995,7 @@ END
 START
 Japanese RTK
 Keyword: rice
-Clue:
+Clue: no story
 Kanji: 米
 Story: [no story - horns and tree]
 Note: primitive meaning _rice_ or _United States_ or _America_.
@@ -10953,10 +10955,10 @@ END
 START
 Japanese RTK
 Keyword: lend
-Clue:
+Clue: not BORROW
 Kanji: 貸
 Story: **Lend** a friend _clams_ and you risk excuses as a _substitute_ for repayment.
-Note:
+Note: don't mix up with BORROW (借).
 <!--ID: 1793478759072-->
 END
 
@@ -11639,10 +11641,10 @@ END
 START
 Japanese RTK
 Keyword: leak
-Clue:
+Clue: not DRIP
 Kanji: 漏
 Story: The damage surveyor gave us small _flags_ to mark every spot where _water_ **leaks** in when it _rains_.
-Note:
+Note: don't mix up with DRIP (滴).
 <!--ID: 1795037849798-->
 END
 
@@ -11710,10 +11712,10 @@ END
 START
 Japanese RTK
 Keyword: daytime
-Clue:
+Clue: not DAYBREAK
 Kanji: 昼
 Story: Japanese roosters play a _shakuhachi flute_ at _nightbreak_ to announce that **daytime** has begun.
-Note:
+Note: don't mix up with DAYBREAK (暁).
 <!--ID: 1795037849915-->
 END
 
@@ -12452,10 +12454,10 @@ END
 START
 Japanese RTK
 Keyword: hurry
-Clue:
+Clue: not JUNIOR
 Kanji: 急
 Story: My parents were due and I **hurried** round with the _broom, heart_ racing, the rubbish _bound up_ in a bag and hidden.
-Note:
+Note: I mix up the stories for JUNIOR (徒) and HURRY (急).
 <!--ID: 1795636837041-->
 END
 
@@ -12876,10 +12878,10 @@ END
 START
 Japanese RTK
 Keyword: borrow
-Clue:
+Clue: not LEND
 Kanji: 借
 Story: _Once upon a time_, _Mr. T_ **borrowed** Red Riding Hood's cape, and the wolf met a terrible end.
-Note:
+Note: don't mix up with LEND (貸).
 <!--ID: 1795818256968-->
 END
 
@@ -12906,10 +12908,10 @@ END
 START
 Japanese RTK
 Keyword: scatter
-Clue:
+Clue: not STIRRED UP
 Kanji: 散
 Story: The _taskmaster_ kicked over the slaves' lunch, **scattering** _salad_ and _flesh_ across the dirt.
-Note:
+Note: don't mix up with STIRRED UP (奮).
 <!--ID: 1795818257018-->
 END
 
@@ -12919,7 +12921,7 @@ Keyword: twenty
 Clue:
 Kanji: 廿
 Story: A _generation_ is 30, one less stroke is **twenty**.
-Note: 廿 is actually a jinmeiyō kanji. There are more 丗 (rare) and 卌 (archaic). 丗 is a variant of GENERATION (世), so the GENERATION story is actually spot on.
+Note: 廿 is actually a jinmeiyō kanji. There are more: 丗 (rare) and 卌 (archaic). 丗 is a variant of GENERATION (世), so the GENERATION story is actually spot on.
 <!--ID: 1795818257035-->
 END
 
@@ -13032,6 +13034,7 @@ Clue:
 Kanji: 暁
 Story: Standing outside all _day_, the _straw man_ is always the first to see the _sun_ at **daybreak**.
 Note: 暁 is the word for DAYBREAK, while NIGHTBREAK (旦) is a 2010 addition that only appears in compounds, e.g. 元旦(がんたん) meaning New Year's Day morning.
+Don't mix up with DAYTIME (昼).
 <!--ID: 1795902050619-->
 END
 
@@ -13134,6 +13137,7 @@ Clue:
 Kanji: 藤
 Story: Under a _quarter moon_, the **wisteria's** tiny _flowers_ hang down like purple _grains of rice_.
 Note: wisteria - the drooping clusters of tiny purple flowers my mother loves.
+Cf. FACSIMILE (謄).
 <!--ID: 1795902050803-->
 END
 
@@ -13144,6 +13148,7 @@ Clue:
 Kanji: 謄
 Story: The _moon_ landings were faked with a *quarter*-scale **facsimile** of the _moon_, and Armstrong speaking his famous _words_ in a movie studio.
 Note: facsimile - "an exact copy or reproduction of something."
+Cf. WISTERIA (藤).
 <!--ID: 1795902050820-->
 END
 
@@ -13171,7 +13176,7 @@ END
 START
 Japanese RTK
 Keyword: of
-Clue:
+Clue: Saturday morning TV
 Kanji: 之
 Story: The _Z_ **of** Zorro wearing a _top hat_.
 Note: Heisig gives 之 the primitive meaning children's _building blocks_, but on Koohii most people use _Zorro_.
@@ -13306,7 +13311,7 @@ END
 START
 Japanese RTK
 Keyword: tender
-Clue:
+Clue: he became ...
 Kanji: 柔
 Story: He grew **tender** with age and hung up his _halberd_ on a _tree_, all too aware of all the children he'd orphaned.
 Note:
@@ -13433,6 +13438,7 @@ Note: don't mix up with DROWN (没).
 溺 is overwhelmed/swallowed up (by water or emotion).
 溺 should have the drown keyword, DROWN (没) should be "go under" and SINK (沈) is fine as it is.
 See the DROWN note for more.
+Notice the difference in this 2010 addition between the 冫 in 溺 and WEAK (弱).
 <!--ID: 1796164925169-->
 END
 
@@ -13543,7 +13549,7 @@ Keyword: bestow
 Clue: not IMPART, GRANT or GIVE
 Kanji: 与
 Story: A fortune was **bestowed** on the shepherd boy who killed the rebel leader with _one_ stone from his _slingshot_.
-Note: introduces the pseudo component (与 minus the 一) meaning _slingshot_ (we never use it again, so it's got limited value).
+Note: introduces the pseudo component (与 minus the 一) meaning _slingshot_.
 Stroke-wise, it's the top 一, the last stroke of BOW (弓) and then 一
 Don't mix up BESTOW (与), IMPART (授), GRANT (賜) or GIVE (呉).
 <!--ID: 1796164925345-->
@@ -13562,11 +13568,12 @@ END
 START
 Japanese RTK
 Keyword: somebody
-Clue: no real components
+Clue: no real components, not SOMEONE
 Kanji: 身
 Story: He thinks he's a **somebody** and looks down his _nose_ at the nobodies.
 Note: a strange beast; 自 but with the bottom of 耳 (but without the right overshoot), the hook of 月 and a slashing ノ
 In cjkvi-ids, it's just a sequence of strokes, not even 自 is seen as a component. Ditto Jisho - it's a radical in its own right (though not of any jōyō kanji).
+Don't mix up with SOMEONE (者).
 <!--ID: 1796164925378-->
 END
 
@@ -13600,4 +13607,207 @@ Note: as a primitive the 匕 is dropped, leaving the component 耂 (but still me
 Stroke-wise it's 土, ノ and then 匕
 Don't mix up with VENERABLE OLD MAN (翁).
 <!--ID: 1796164925428-->
+END
+
+START
+Japanese RTK
+Keyword: consider
+Clue:
+Kanji: 考
+Story: Before you shoot an _old man_ with a _slingshot_, carefully **consider** the consequences.
+Note: claiming BESTOW (与) and 考 share a common _slingshot_ component is a stretch.
+<!--ID: 1796338811487-->
+END
+
+START
+Japanese RTK
+Keyword: filial piety
+Clue:
+Kanji: 孝
+Story: **Filial piety** means the _child_ carries the _old man_ once his legs give out.
+Note:
+<!--ID: 1796338811494-->
+END
+
+START
+Japanese RTK
+Keyword: teach
+Clue:
+Kanji: 教
+Story: A _taskmaster_ was hired to **teach** the spoilt brats some _filial piety_.
+Note:
+<!--ID: 1796338811500-->
+END
+
+START
+Japanese RTK
+Keyword: torture
+Clue:
+Kanji: 拷
+Story: **Torture** is breaking a man's _fingers_ one by one and leaving him to _consider_ between each.
+Note:
+<!--ID: 1796338811522-->
+END
+
+START
+Japanese RTK
+Keyword: someone
+Clue: not SOMEBODY
+Kanji: 者
+Story: **Someone** has left the poor _old man_ out in the _sun_ again.
+Note: primitive meaning _puppet (on strings)_ (土 as wooden cross-bar, 丿 as string and 日 as the dangling body).
+Don't mix up with SOMEBODY (身).
+<!--ID: 1796338811535-->
+END
+
+START
+Japanese RTK
+Keyword: boil
+Clue:
+Kanji: 煮
+Story: Voodoo priests sometimes **boil** a _puppet_ over an _oven fire_ to really make the victim feel the heat.
+Note:
+<!--ID: 1796338811567-->
+END
+
+START
+Japanese RTK
+Keyword: renowned
+Clue:
+Kanji: 著
+Story: The stage was showered with _flowers_ when the **renowned** _puppet_ took its final bow.
+Note:
+<!--ID: 1796338811584-->
+END
+
+START
+Japanese RTK
+Keyword: chopsticks
+Clue:
+Kanji: 箸
+Story: I made the pre-jōyō _puppet's_ arms out of disposable _bamboo_ **chopsticks**.
+Note: like GAMBLE (賭), this is a 2010 addition and there's an extra _drop_ before the 日
+箸(はし)
+<!--ID: 1796338811601-->
+END
+
+START
+Japanese RTK
+Keyword: signature
+Clue:
+Kanji: 署
+Story: The maker's **signature** is a strange blue _eye_ painted on the back of every _puppet_.
+Note:
+<!--ID: 1796338811618-->
+END
+
+START
+Japanese RTK
+Keyword: sultry
+Clue:
+Kanji: 暑
+Story: On that **sultry** afternoon, even the wooden _puppets_ started to sweat in the blazing _sun_.
+Note: sultry - "hot, humid, and oppressively still."
+<!--ID: 1796338811635-->
+END
+
+START
+Japanese RTK
+Keyword: various
+Clue: not MISCELLANEOUS
+Kanji: 諸
+Story: The kid's _puppet_ says **various** _words_, all of them extremely annoying.
+Note: don't mix up with MISCELLANEOUS (雑).
+<!--ID: 1796338811651-->
+END
+
+START
+Japanese RTK
+Keyword: boar
+Clue:
+Kanji: 猪
+Story: The huge **boar** tossed the _pack of wild dogs_ around like _puppets_ on broken strings.
+Note:
+<!--ID: 1796338811668-->
+END
+
+START
+Japanese RTK
+Keyword: strand
+Clue:
+Kanji: 渚
+Story: On the **strand**, I found a weather-beaten _puppet_, washed up by the _water_ among the driftwood.
+Note:
+<!--ID: 1796338811684-->
+END
+
+START
+Japanese RTK
+Keyword: gamble
+Clue:
+Kanji: 賭
+Story: A cheap pre-jōyō _puppet_ was all I had to show for all the _clams_ I **gambled** at the fair.
+Note: like CHOPSTICKS (箸), this is a 2010 addition and there's an extra _drop_ before the 日
+<!--ID: 1796338811702-->
+END
+
+START
+Japanese RTK
+Keyword: gorge
+Clue:
+Kanji: 峡
+Story: A **gorge** is where God cut into a _mountain_ with a pair of _scissors_.
+Note: introduces the Chinese character primitive 夹 meaning _scissors_ (the _horns_ (丷) are the _scissors_ carried by the HUSBAND (夫)). Stroke-wise, it's top 一, 丷 and then 大
+<!--ID: 1796338811718-->
+END
+
+START
+Japanese RTK
+Keyword: cramped
+Clue:
+Kanji: 狭
+Story: In a **cramped** space, a brave man faced a _pack of wild dogs_ armed only with a _scissors_.
+Note:
+<!--ID: 1796338811735-->
+END
+
+START
+Japanese RTK
+Keyword: sandwiched
+Clue:
+Kanji: 挟
+Story: **Sandwiched** together on the train, the girl reached for her _scissors_ when she felt _fingers_ moving up her skirt.
+Note:
+<!--ID: 1796338811752-->
+END
+
+START
+Japanese RTK
+Keyword: cheek
+Clue:
+Kanji: 頬
+Story: She slashed at the mugger's _head_ with her _scissors_ and cut both his **cheeks** wide open.
+Note: sounds like Heath Ledger's Joker and his Glasgow smile.
+<!--ID: 1796338811768-->
+END
+
+START
+Japanese RTK
+Keyword: chase
+Clue:
+Kanji: 追
+Story: The _maestro_, coattails flapping wildly, was **chased** down the _road_ after his awful performance.
+Note: introduces the rare kanji primitive 𠂤 meaning _maestro_ (boxes are tuxedo and tails and he's waving his baton, the _drop_). Stroke-wise, it's ノ, 丨 and boxes.
+Maestro - "a distinguished conductor or composer of classical music."
+<!--ID: 1796338811785-->
+END
+
+START
+Japanese RTK
+Keyword: large hill
+Clue:
+Kanji: 阜
+Story: At the top of the **large hill**, the _maestro_ conducts his band of _ten_ musicians.
+Note:
+<!--ID: 1796338811802-->
 END

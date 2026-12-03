@@ -946,8 +946,11 @@ def check_clue(card: Card, report: Report) -> None:
     if not clue:
         return
     # A trailing ALL-CAPS keyword reference may legitimately end in a full
-    # stop that belongs to the keyword itself (数: "not NO.").
-    if clue.endswith(".") and not re.search(r"\b[A-Z][A-Z.]*\.$", clue):
+    # stop that belongs to the keyword itself (数: "not NO."). A trailing
+    # ellipsis is a deliberate fill-in-the-blank cue (柔: "he became ..."),
+    # not a full stop.
+    if (clue.endswith(".") and not clue.endswith("...")
+            and not re.search(r"\b[A-Z][A-Z.]*\.$", clue)):
         report.warn("L001", card, f"Clue ends with a full stop: {clue!r} — Clue fields "
                                   "carry no closing punctuation, drop the final '.'")
     if "(" in clue or ")" in clue:
