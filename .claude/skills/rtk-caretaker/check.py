@@ -934,6 +934,12 @@ def check_note(card: Card, report: Report) -> None:
                                           "'I' excepted)")
         for m in re.finditer(r"primitives? meaning\s+((?:\*\*[^*\n]+\*\*[,;]?\s*(?:or|and)?\s*)+)",
                              text, re.IGNORECASE):
+            # The card's own keyword in **bold** is the deck's convention for
+            # referring to the keyword in a Note ("primitive meaning **leg**
+            # or _wooden leg_" on 足) — only bold on some other name is off.
+            bolded = re.findall(r"\*\*([^*\n]+)\*\*", m.group(1))
+            if all(b.strip().lower() == card.keyword.lower() for b in bolded):
+                continue
             report.info("N002", card, f"primitive meaning given in **bold**: "
                                       f"{m.group(1).strip()!r} — the deck marks primitive names "
                                       "with _italics_ and reserves **bold** for keywords")

@@ -2,3 +2,4 @@ README.md
 primitives.md
 person.md
 mr-t-stories.md
+drops.md

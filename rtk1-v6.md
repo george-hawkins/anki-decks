@@ -3810,10 +3810,10 @@ END
 START
 Japanese RTK
 Keyword: test
-Clue:
+Clue: not EXAM
 Kanji: 試
 Story: In an essay **test**, you are judged on both your choice of _words_ and your writing _style_.
-Note:
+Note: don't mix up with EXAM (校).
 <!--ID: 1786481136096-->
 END
 
@@ -13810,4 +13810,207 @@ Kanji: 阜
 Story: At the top of the **large hill**, the _maestro_ conducts his band of _ten_ musicians.
 Note:
 <!--ID: 1796338811802-->
+END
+
+START
+Japanese RTK
+Keyword: expert
+Clue:
+Kanji: 師
+Story: The **expert** _maestro_ never needs his _towel_ despite the hot _ceiling_ lights.
+Note: cf. COMMANDER (帥).
+<!--ID: 1796422136184-->
+END
+
+START
+Japanese RTK
+Keyword: commander
+Clue:
+Kanji: 帥
+Story: The **commander** conducted the battle like a _maestro_, but ended it waving his _towel_ in surrender.
+Note: cf. EXPERT (師).
+<!--ID: 1796422136190-->
+END
+
+START
+Japanese RTK
+Keyword: bureaucrat
+Clue:
+Kanji: 官
+Story: The _maestro_ traded his _baton_ for a **bureaucrat's** clipboard and now does _house_ inspections.
+Note: the **bureaucrat** has lost the _maestro's_ baton.
+<!--ID: 1796422136193-->
+END
+
+START
+Japanese RTK
+Keyword: coffin
+Clue:
+Kanji: 棺
+Story: The _bureaucrat_ was buried in a **coffin** made from the _wood_ of his own desk.
+Note:
+<!--ID: 1796422136195-->
+END
+
+START
+Japanese RTK
+Keyword: pipe
+Clue:
+Kanji: 管
+Story: The inter-office _bamboo_ **pipes** rattle all day as Japanese _bureaucrats_ send messages back and forth.
+Note:
+<!--ID: 1796422136199-->
+END
+
+START
+Japanese RTK
+Keyword: father
+Clue: no story
+Kanji: 父
+Story: [no story - ハ and 乂]
+Note: Heisig sees the rod (一) of the 攵 replaced with a sweat _drop_ (丶) of concern. A Koohii user suggests a collar (ハ) with a tie (乂) about to be tied.
+Stroke-wise, it's ハ, ノ and then 乀
+<!--ID: 1796422136202-->
+END
+
+START
+Japanese RTK
+Keyword: cauldron
+Clue:
+Kanji: 釜
+Story: With his legs splayed wide, my _father_ couldn't be jammed into the cannibals' _metal_ **cauldron**.
+Note: the 乂 of 父 forms the 𠆢 of 金
+A 2010 addition, but with no unexpected strokes.
+<!--ID: 1796422136204-->
+END
+
+START
+Japanese RTK
+Keyword: mingle
+Clue:
+Kanji: 交
+Story: My _father_ put on his _top hat_ and **mingled** with the guests at the party.
+Note:
+<!--ID: 1796422136206-->
+END
+
+START
+Japanese RTK
+Keyword: merit
+Clue:
+Kanji: 効
+Story: At the office party, you can see the **merit** of alcohol: it has the _power_ to make introverts _mingle_.
+Note:
+<!--ID: 1796422136208-->
+END
+
+START
+Japanese RTK
+Keyword: contrast
+Clue:
+Kanji: 較
+Story: People _mingle_ and chat, in **contrast**, when _cars mingle_ at a busy intersection they crash.
+Note:
+<!--ID: 1796422136210-->
+END
+
+START
+Japanese RTK
+Keyword: exam
+Clue: not TEST
+Kanji: 校
+Story: After the **exam**, we all _mingled_ under the big _tree_ outside, comparing answers.
+Note: don't mix up with TEST (試).
+<!--ID: 1796422136212-->
+END
+
+START
+Japanese RTK
+Keyword: leg
+Clue:
+Kanji: 足
+Story: Surgeons _mended_ my **leg** after the shark's _mouth_ clamped onto it.
+Note: primitive meaning **leg** or _wooden leg_ in its squashed left-hard form 𧾷 (to avoid confusion with _human legs_, _animal legs_ and _walking legs_).
+The stroke order is actually the same for 足 and 𧾷
+<!--ID: 1796422136214-->
+END
+
+START
+Japanese RTK
+Keyword: stimulate
+Clue:
+Kanji: 促
+Story: _Mr. T_ **stimulates** slackers into action with one swift kick of his _leg_.
+Note:
+<!--ID: 1796422136216-->
+END
+
+START
+Japanese RTK
+Keyword: nab
+Clue:
+Kanji: 捉
+Story: His nimble _fingers_ **nabbed** my wallet, but he then tripped over my _leg_.
+Note:
+<!--ID: 1796422136218-->
+END
+
+START
+Japanese RTK
+Keyword: long-distance
+Clue:
+Kanji: 距
+Story: With _gigantic wooden legs_, any **long-distance** walk becomes just a few strides.
+Note:
+<!--ID: 1796422136220-->
+END
+
+START
+Japanese RTK
+Keyword: path
+Clue:
+Kanji: 路
+Story: We must _each_ walk our own **path**, even those of us with _wooden legs_.
+Note:
+<!--ID: 1796422136223-->
+END
+
+START
+Japanese RTK
+Keyword: dew
+Clue:
+Kanji: 露
+Story: The _path_ is soaking wet but it didn't _rain_ last night, it's just the **dew**.
+Note:
+<!--ID: 1796422136225-->
+END
+
+START
+Japanese RTK
+Keyword: hop
+Clue:
+Kanji: 跳
+Story: Reading the _portents_ in the tea leaves, the gypsy told me I'd soon be **hopping** about on a _wooden leg_.
+Note:
+<!--ID: 1796422136227-->
+END
+
+START
+Japanese RTK
+Keyword: leap
+Clue:
+Kanji: 躍
+Story: Flapping its _feathers_, the _turkey_ tried to **leap** from the barn; now it walks on _wooden legs_.
+Note: cf. WEEKDAY (曜) and LAUNDRY (濯).
+<!--ID: 1796422136229-->
+END
+
+START
+Japanese RTK
+Keyword: tread
+Clue:
+Kanji: 践
+Story: On the wine festival _float_, the old sailor **treads** grapes with his _wooden leg_.
+Note:
+<!--ID: 1796422136231-->
 END
