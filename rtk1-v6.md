@@ -7338,10 +7338,10 @@ END
 START
 Japanese RTK
 Keyword: put up a notice
-Clue: not AFFIX
+Clue: not AFFIXED
 Kanji: 掲
 Story: The piano teacher had **put up a notice** explaining that his _fingers_ were tired and that he was going to take an extended _siesta_.
-Note:
+Note: don't mix up with AFFIXED (附).
 <!--ID: 1790004802096-->
 END
 
@@ -10888,7 +10888,7 @@ Keyword: adhere
 Clue:
 Kanji: 付
 Story: _Mr. T_ **adheres** to one rule, make a plan and stick to it like _glue_.
-Note: don't mix up ADHERE with _glue_ when using it as a primitive.
+Note: don't mix up ADHERE with _glue_ when using it as a primitive. Or with AFFIXED (附) where it's a component.
 <!--ID: 1793398389364-->
 END
 
@@ -12624,7 +12624,7 @@ Clue:
 Kanji: 伊
 Story: _Mr. T_ got a job in **Italy** taking a _mop_ to the mafia.
 Note: introduces the hyōgai kanji primitive 尹 meaning _mop_ (a swish instead of the _rake's_ hook).
-Italy is now generally written as イタリア
+Italy is now written as イタリア. 伊 was used for the イ sound in the phonetic kanji spelling.
 <!--ID: 1795731600120-->
 END
 
@@ -13144,11 +13144,12 @@ END
 START
 Japanese RTK
 Keyword: facsimile
-Clue:
+Clue: not COPY
 Kanji: 謄
 Story: The _moon_ landings were faked with a *quarter*-scale **facsimile** of the _moon_, and Armstrong speaking his famous _words_ in a movie studio.
 Note: facsimile - "an exact copy or reproduction of something."
 Cf. WISTERIA (藤).
+Don't mix up with COPY (写).
 <!--ID: 1795902050820-->
 END
 
@@ -13558,10 +13559,10 @@ END
 START
 Japanese RTK
 Keyword: copy
-Clue:
+Clue: not FACSIMILE
 Kanji: 写
 Story: The _crown bestowed_ on the beauty queen is just a cheap **copy**.
-Note:
+Note: don't mix up with FACSIMILE (謄).
 <!--ID: 1796164925361-->
 END
 
@@ -13706,8 +13707,9 @@ Japanese RTK
 Keyword: sultry
 Clue:
 Kanji: 暑
-Story: On that **sultry** afternoon, even the wooden _puppets_ started to sweat in the blazing _sun_.
+Story: On that **sultry** afternoon, even the wooden _puppets_ started to sweat in the blazing _sun_ overhead.
 Note: sultry - "hot, humid, and oppressively still."
+Overhead is trying to emphasize the location of the _sun_.
 <!--ID: 1796338811635-->
 END
 
@@ -13968,10 +13970,10 @@ END
 START
 Japanese RTK
 Keyword: path
-Clue:
+Clue: not TRAIL
 Kanji: 路
 Story: We must _each_ walk our own **path**, even those of us with _wooden legs_.
-Note:
+Note: don't mix up with TRAIL (踪).
 <!--ID: 1796422136223-->
 END
 
@@ -14008,9 +14010,215 @@ END
 START
 Japanese RTK
 Keyword: tread
-Clue:
+Clue: not STEP
 Kanji: 践
 Story: On the wine festival _float_, the old sailor **treads** grapes with his _wooden leg_.
-Note:
+Note: don't mix up TREAD (践) and STEP (踏).
 <!--ID: 1796422136231-->
+END
+
+START
+Japanese RTK
+Keyword: step
+Clue: not TREAD
+Kanji: 踏
+Story: I took every **step** carefully, but my _wooden leg_ still got covered in _water_ and I had to leave it to dry in the _sun_.
+Note: don't mix up TREAD (践) and STEP (踏).
+<!--ID: 1796573780703-->
+END
+
+START
+Japanese RTK
+Keyword: trail
+Clue: not PATH
+Kanji: 踪
+Story: The holiest **trail** in my _religion_ is the one left by our founder's _wooden leg_.
+Note: don't mix up with PATH (路).
+<!--ID: 1796573780711-->
+END
+
+START
+Japanese RTK
+Keyword: skeleton
+Clue: story ignores one component
+Kanji: 骨
+Story: A **skeleton** is the frame your _flesh_ hangs from.
+Note: 骨 looks like a little robot with a helmet-like head looking right.
+The top (including the _crown_) is a thing in its own right, it's not e.g. a simplified 囟 (like some 田 components). It comes from the archaic Chinese character 冎 (that oddly looks the other way).
+Stroke-wise, there are no surprises - the inner box is 丨 and then 一
+<!--ID: 1796573780717-->
+END
+
+START
+Japanese RTK
+Keyword: slippery
+Clue:
+Kanji: 滑
+Story: The floor is so **slippery**, the warning signs at the pool show a _skeleton_ lying in a puddle of _water_.
+Note:
+<!--ID: 1796573780721-->
+END
+
+START
+Japanese RTK
+Keyword: marrow
+Clue:
+Kanji: 髄
+Story: Each bone of a _skeleton possesses_ a soft _road_ of **marrow** running through it.
+Note:
+<!--ID: 1796573780734-->
+END
+
+START
+Japanese RTK
+Keyword: calamity
+Clue:
+Kanji: 禍
+Story: What a **calamity**, the bride tripped and broke her _jawbone_ on the _altar_.
+Note: introduces the rare kanji primitive 咼 meaning _jawbone_ (the unsquashed head of the SKELETON (骨) plus 口 to emphasize the jaw).
+<!--ID: 1796573780750-->
+END
+
+START
+Japanese RTK
+Keyword: whirlpool
+Clue:
+Kanji: 渦
+Story: Weeks after the **whirlpool** swallowed him, the swimmer's _jawbone_ turned up in the shallow _water_.
+Note:
+<!--ID: 1796573780767-->
+END
+
+START
+Japanese RTK
+Keyword: pot
+Clue:
+Kanji: 鍋
+Story: Snape's small _metal_ **pot** has a handle made from a human _jawbone_.
+Note:
+<!--ID: 1796573780784-->
+END
+
+START
+Japanese RTK
+Keyword: overdo
+Clue:
+Kanji: 過
+Story: If you **overdo** the speed on this bumpy _road_, you'll crack your _jawbone_ on the wheel.
+Note:
+<!--ID: 1796573780808-->
+END
+
+START
+Japanese RTK
+Keyword: Heights
+Clue:
+Kanji: 阪
+Story: The residents of the **Heights** are _anti_ anyone else building on their _pinnacle_.
+Note: introduces the kanji component ⻖ meaning _pinnacle_, derived from LARGE HILL (阜); it always appears on the left. There's an almost identical component ⻏, derived from CITY WALLS (邑), also meaning _city walls_ that appears (much later) on the right, e.g. SECTION (部).
+It's Heights as in place names.
+Cf. SLOPE (坂).
+The ⻖ is three strokes - ㇇, ㇁ and then the long ㇑ - in Chinese, it's two, a 3 and the ㇑
+<!--ID: 1796573780818-->
+END
+
+START
+Japanese RTK
+Keyword: Africa
+Clue:
+Kanji: 阿
+Story: The _little engine that could_ chugged up to the _pinnacle_ of Kilimanjaro, **Africa's** highest point.
+Note: Africa is now written アフリカ. 阿 was used for the ア sound in the phonetic kanji spelling. Cf. ITALY (伊).
+Some people see the "Bot" of Botswana in 阿
+<!--ID: 1796573780834-->
+END
+
+START
+Japanese RTK
+Keyword: occasion
+Clue:
+Kanji: 際
+Story: On great **occasions**, a bloody _ritual_ is held on the _pinnacle_ of the Aztec pyramid.
+Note:
+<!--ID: 1796573780851-->
+END
+
+START
+Japanese RTK
+Keyword: hinder
+Clue:
+Kanji: 障
+Story: The park ranger waved his _badge_ to **hinder** our climb to the _pinnacle_.
+Note:
+<!--ID: 1796573780868-->
+END
+
+START
+Japanese RTK
+Keyword: chink
+Clue:
+Kanji: 隙
+Story: I could see the _sun_ through _two little_ **chinks** in the wall around the _pinnacle_.
+Note: this is a 2010 addition, hence the 小 form over 日 rather than the form seen in 当
+<!--ID: 1796573780885-->
+END
+
+START
+Japanese RTK
+Keyword: follow
+Clue:
+Kanji: 随
+Story: If you _possess_ a pass for the _pinnacle_, just **follow** this _road_.
+Note: cf. MARROW (髄).
+<!--ID: 1796573780909-->
+END
+
+START
+Japanese RTK
+Keyword: auxiliary
+Clue:
+Kanji: 陪
+Story: The general takes the glory on the _pinnacle_, while his **auxiliary** just trails with the _muzzle_ for his dog.
+Note: auxiliary - "a person in a supporting, secondary role"
+<!--ID: 1796573780919-->
+END
+
+START
+Japanese RTK
+Keyword: sunshine
+Clue:
+Kanji: 陽
+Story: The _pinnacle_ soaks up **sunshine** the way a _piggy bank_ gobbles up coins.
+Note: 陽(ヨウ) is the white masculine yang of yin and yang; originally, the sunny (yang) and shady (yin) sides of a hill.
+<!--ID: 1796573780935-->
+END
+
+START
+Japanese RTK
+Keyword: line up
+Clue:
+Kanji: 陳
+Story: The headstones **lined up** on the _pinnacle_ all face _east_, waiting for the Resurrection.
+Note:
+<!--ID: 1796573780968-->
+END
+
+START
+Japanese RTK
+Keyword: ward off
+Clue:
+Kanji: 防
+Story: From the _pinnacle_, they could **ward off** attacks from every _direction_.
+Note:
+<!--ID: 1796573781010-->
+END
+
+START
+Japanese RTK
+Keyword: affixed
+Clue:
+Kanji: 附
+Story: Visitors to the monastery at the _pinnacle_ must _adhere_ to the rules **affixed** to the door.
+Note: don't mix up with ADHERE (付), i.e. 附 without the ⻖
+<!--ID: 1796573781036-->
 END
