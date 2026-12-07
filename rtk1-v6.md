@@ -2841,10 +2841,11 @@ END
 START
 Japanese RTK
 Keyword: plug
-Clue:
+Clue: not PLUG UP
 Kanji: 栓
 Story: The _king_ sat under his _umbrella_ offering the poor workmen useless advice, "you'll need the _whole tree_ to **plug** that gap."
 Note: Heisig feels _whole_ is too abstract and it's better to focus on _tree_, _umbrella_ and _king_.
+Don't mix up with PLUG UP (窒).
 <!--ID: 1786051484847-->
 END
 
@@ -5853,8 +5854,9 @@ Japanese RTK
 Keyword: consummate
 Clue:
 Kanji: 遂
-Story: The _sow_ may not have _horns_, but her tusks were just as deadly and she wanted the marriage **consummated** right now; she hauled her new husband off the _road_ and into the bushes.
-Note:
+Story: _Valkyrie Miss Piggy_ dragged Kermit off the _road_ to **consummate** their marriage at last.
+Note: introduces the non-Heisig obscure ideograph 㒸 (_horns_ and _sow_) meaning _Valkyrie Miss Piggy_.
+Cf. CONSUMMATE (遂) with REGIMENT (隊) and CRASH (墜).
 <!--ID: 1787604563383-->
 END
 
@@ -11381,8 +11383,8 @@ Japanese RTK
 Keyword: dissolve
 Clue:
 Kanji: 融
-Story: The witch adds a large _insect_ to the brew in her _tripod_ and watches it **dissolve**.
-Note: introduces the non-jōyō kanji primitive 鬲 meaning _tripod_ - a _ceiling_ lid over its _mouth_, and a _hood_ with three legs (_human legs_ and a no-hook _spike_).
+Story: The witch adds a large _insect_ to the brew in her _tripod pot_ and watches it **dissolve**.
+Note: introduces the non-jōyō kanji primitive 鬲 meaning _tripod pot_ - a _ceiling_ lid over its _mouth_, and a _hood_ with three legs (_human legs_ and a no-hook _spike_).
 Cf. ISOLATE (隔).
 <!--ID: 1794946686246-->
 END
@@ -12467,7 +12469,7 @@ Keyword: calm
 Clue:
 Kanji: 穏
 Story: Granny swept up the _wheat_ with her _broom_, her _heart_ **calm** despite the _vulture_ watching her.
-Note:
+Note: cf. CALM (穏) and CONCEAL (隠).
 <!--ID: 1795636837057-->
 END
 
@@ -14221,4 +14223,208 @@ Kanji: 附
 Story: Visitors to the monastery at the _pinnacle_ must _adhere_ to the rules **affixed** to the door.
 Note: don't mix up with ADHERE (付), i.e. 附 without the ⻖
 <!--ID: 1796573781036-->
+END
+
+START
+Japanese RTK
+Keyword: Inst.
+Clue:
+Kanji: 院
+Story: _Perfect_ scores are rare at the elite **institution** on the _pinnacle_.
+Note:
+<!--ID: 1796762021250-->
+END
+
+START
+Japanese RTK
+Keyword: camp
+Clue:
+Kanji: 陣
+Story: You have to leave your _car_ at the base **camp** and then walk to the _pinnacle_.
+Note:
+<!--ID: 1796762021258-->
+END
+
+START
+Japanese RTK
+Keyword: regiment
+Clue:
+Kanji: 隊
+Story: _Valkyrie Miss Piggy_ charged down from the _pinnacle_ at the head of her fearsome **regiment**.
+Note: cf. CONSUMMATE (遂) with REGIMENT (隊) and CRASH (墜).
+<!--ID: 1796762021264-->
+END
+
+START
+Japanese RTK
+Keyword: crash
+Clue:
+Kanji: 墜
+Story: _Valkyrie Miss Piggy_ **crashed** head first into the _soil_, while the rest of her _regiment_ landed gracefully.
+Note: cf. DEGENERATE (堕) and CRASH (墜), they're the only two jōyō kanji where ⻖ is squashed above another component, 土 in both cases. Both involve a fall from _pinnacle_ to _ground_.
+Cf. CONSUMMATE (遂) with REGIMENT (隊) and CRASH (墜).
+<!--ID: 1796762021268-->
+END
+
+START
+Japanese RTK
+Keyword: descend
+Clue:
+Kanji: 降
+Story: The gentleman **descended** so quickly from the _pinnacle_ on his long _walking legs_ that he lost his _monocle_ in the process.
+Note: 㐄 appears in _sunglasses_ 舛 and here. And later in _locket_ (韋) and Heisig says it appears in YEAR (年), but YEAR is a thing in its own right.
+Descend (in this sense) - "to move or drop from a higher place" (as in snow etc.).
+<!--ID: 1796762021275-->
+END
+
+START
+Japanese RTK
+Keyword: story
+Clue: of a building
+Kanji: 階
+Story: Climb _all_ the **stories** of a skyscraper and you'll reach its _pinnacle_.
+Note: cf. HIGHNESS (陛) and STORY (階).
+階(カイ)
+<!--ID: 1796762021287-->
+END
+
+START
+Japanese RTK
+Keyword: highness
+Clue:
+Kanji: 陛
+Story: The peasants' homes on the _ground_ can't be _compared_ to His **Highness's** palace on the _pinnacle_.
+Note: cf. HIGHNESS (陛) and STORY (階).
+<!--ID: 1796762021304-->
+END
+
+START
+Japanese RTK
+Keyword: neighboring
+Clue:
+Kanji: 隣
+Story: The young _American_ lady on the **neighboring** _pinnacle_ wears nothing but _sunglasses_ when sunbathing.
+Note:
+<!--ID: 1796762021320-->
+END
+
+START
+Japanese RTK
+Keyword: isolate
+Clue:
+Kanji: 隔
+Story: The recluse lives an **isolated** life on the _pinnacle_, with nothing but a _tripod pot_ for cooking.
+Note: cf. DISSOLVE (融).
+<!--ID: 1796762021338-->
+END
+
+START
+Japanese RTK
+Keyword: conceal
+Clue:
+Kanji: 隠
+Story: The **concealed** entrance to the _heart_ of the _pinnacle_ opens when you move the _broom_ with the _vulture_ on top.
+Note: cf. CALM (穏) and CONCEAL (隠).
+<!--ID: 1796762021359-->
+END
+
+START
+Japanese RTK
+Keyword: degenerate
+Clue:
+Kanji: 堕
+Story: That **degenerate** sleeping on the _ground_ once _possessed_ a mansion on the _pinnacle_.
+Note: cf. DEGENERATE (堕) and CRASH (墜), they're the only two jōyō kanji where ⻖ is squashed above another component, 土 in both cases. Both involve a fall from _pinnacle_ to _ground_.
+<!--ID: 1796762021371-->
+END
+
+START
+Japanese RTK
+Keyword: collapse
+Clue:
+Kanji: 陥
+Story: Indy snatched the idol, _bound up_ in cloth since _olden times_, and ran as the temple on the _pinnacle_ **collapsed**.
+Note:
+<!--ID: 1796762021404-->
+END
+
+START
+Japanese RTK
+Keyword: hole
+Clue:
+Kanji: 穴
+Story: The octopus's _house_ is any **hole** big enough for his _eight_ arms.
+Note: in its squashed form the EIGHT (八) of 穴 becomes _human legs_ (儿), as in 空 (for once, Heisig isn't making this up). It still means **hole**.
+<!--ID: 1796762021438-->
+END
+
+START
+Japanese RTK
+Keyword: empty
+Clue:
+Kanji: 空
+Story: The grave robber knew his _craft_ and by dawn the _hole_ was **empty**.
+Note:
+<!--ID: 1796762021472-->
+END
+
+START
+Japanese RTK
+Keyword: withdraw
+Clue:
+Kanji: 控
+Story: I tried to **withdraw** some cash, but my _fingers_ came away _empty_, I was broke.
+Note:
+<!--ID: 1796762021506-->
+END
+
+START
+Japanese RTK
+Keyword: stab
+Clue:
+Kanji: 突
+Story: A madman rode up on a giant _St. Bernard_ and **stabbed** a _hole_ in my front door.
+Note:
+<!--ID: 1796762021540-->
+END
+
+START
+Japanese RTK
+Keyword: research
+Clue:
+Kanji: 究
+Story: It took years of **research** to confirm that a _baseball_ can smash a _hole_ in any window.
+Note:
+<!--ID: 1796762021574-->
+END
+
+START
+Japanese RTK
+Keyword: plug up
+Clue: not PLUG
+Kanji: 窒
+Story: She **plugged up** the _hole_ he'd drilled in the wall to watch her _climax_.
+Note: don't mix up with PLUG (栓).
+<!--ID: 1796762021608-->
+END
+
+START
+Japanese RTK
+Keyword: stealth
+Clue:
+Kanji: 窃
+Story: With great **stealth**, the burglar _cut_ a _hole_ in the display case and grabbed the jewels.
+Note: remember 切 and the _seven_ samurai cutting.
+<!--ID: 1796762021641-->
+END
+
+START
+Japanese RTK
+Keyword: cavern
+Clue:
+Kanji: 窟
+Story: The ground _yielded_ beneath my feet and I fell through a _hole_ into a cold **cavern**.
+Note: a 2010 addition, we already have the established primitive _cavern_ (庶 minus ⺣).
+Imagine the _cavern_ in 庶 is a maze of twenty or more _caves_, while this is just a single _hole_.
+<!--ID: 1796762021674-->
 END
