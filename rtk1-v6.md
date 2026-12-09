@@ -3811,7 +3811,7 @@ END
 START
 Japanese RTK
 Keyword: test
-Clue: not EXAM
+Clue: not EXAM, essay
 Kanji: 試
 Story: In an essay **test**, you are judged on both your choice of _words_ and your writing _style_.
 Note: don't mix up with EXAM (校).
@@ -8209,7 +8209,7 @@ Keyword: window
 Clue:
 Kanji: 窓
 Story: When I looked through the **window** of my girlfriend's _house_, I saw her _(human) legs_ and _elbows_ wrapped around another man; it broke my _heart_.
-Note:
+Note: much later, 穴 (which squashes to 宀 and 儿) is introduced as the keyword HOLE.
 <!--ID: 1791232739857-->
 END
 
@@ -11322,6 +11322,7 @@ Kanji: 塚
 Story: Standing on a small **hillock** of _dirt_ and rock, the _sow crowned_ herself queen of the other farm animals.
 Note: cf. OVERPOWERING (豪).
 The story is similar to Napoleon making himself "president" in Animal Farm.
+Don't mix up HILLOCK (塚), HILL (丘) and LARGE HILL (阜).
 <!--ID: 1794749171691-->
 END
 
@@ -13809,10 +13810,10 @@ END
 START
 Japanese RTK
 Keyword: large hill
-Clue:
+Clue: not HILLOCK or HILL
 Kanji: 阜
 Story: At the top of the **large hill**, the _maestro_ conducts his band of _ten_ musicians.
-Note:
+Note: don't mix up HILLOCK (塚), HILL (丘) and LARGE HILL (阜).
 <!--ID: 1796338811802-->
 END
 
@@ -13921,7 +13922,7 @@ END
 START
 Japanese RTK
 Keyword: exam
-Clue: not TEST
+Clue: not TEST, afterwards
 Kanji: 校
 Story: After the **exam**, we all _mingled_ under the big _tree_ outside, comparing answers.
 Note: don't mix up with TEST (試).
@@ -14047,6 +14048,11 @@ Kanji: 骨
 Story: A **skeleton** is the frame your _flesh_ hangs from.
 Note: 骨 looks like a little robot with a helmet-like head looking right.
 The top (including the _crown_) is a thing in its own right, it's not e.g. a simplified 囟 (like some 田 components). It comes from the archaic Chinese character 冎 (that oddly looks the other way).
+<!--
+Some Japanese fonts have a right-facing glyph for 冎, but many don't and renderers, such as the one in Chrome, use the glyph from a fallback font that does have it (typically the left-facing Chinese form).
+Noto Sans CJK is the Google Android system font that includes all Han variants and can be found here: https://github.com/adobe-fonts/source-han-sans
+Or you can get the one with just the Japanese variants here: https://fonts.google.com/noto/specimen/Noto+Sans+JP
+--> 
 Stroke-wise, there are no surprises - the inner box is 丨 and then 一
 <!--ID: 1796573780717-->
 END
@@ -14427,4 +14433,106 @@ Story: The ground _yielded_ beneath my feet and I fell through a _hole_ into a c
 Note: a 2010 addition, we already have the established primitive _cavern_ (庶 minus ⺣).
 Imagine the _cavern_ in 庶 is a maze of twenty or more _caves_, while this is just a single _hole_.
 <!--ID: 1796762021674-->
+END
+
+START
+Japanese RTK
+Keyword: depression
+Clue: sunken area
+Kanji: 窪
+Story: The **depression** was just a _hole_ full of _water_ and overgrown with _ivy_.
+Note:
+END
+
+START
+Japanese RTK
+Keyword: squeeze
+Clue:
+Kanji: 搾
+Story: Once his assistant had **squeezed** into the box and wiggled her _fingers_ through a _hole_, the magician got out his _saw_.
+Note:
+END
+
+START
+Japanese RTK
+Keyword: kiln
+Clue:
+Kanji: 窯
+Story: Poke a _hole_ in your clay _sheep_ or it'll explode in the **kiln's** _oven fire_.
+Note:
+END
+
+START
+Japanese RTK
+Keyword: hard up
+Clue:
+Kanji: 窮
+Story: Once he was a _somebody_, now he's so **hard up** he lives in a _hole_ and shoots rats with a _bow_.
+Note:
+END
+
+START
+Japanese RTK
+Keyword: grope
+Clue:
+Kanji: 探
+Story: I **groped** around in the _wooden_ drawer and found the _paper punch_ with my _fingers_.
+Note: introduces the kanji component 㓁 meaning _paper punch_ (a HOLE (穴) without its first stroke becomes a thing that makes holes).
+See the note for SEARCH (捜), 探す(さがす) is to search and 探 probably should have got the SEARCH keyword.
+Cf. DEEP (深) and GROPE (探).
+END
+
+START
+Japanese RTK
+Keyword: deep
+Clue:
+Kanji: 深
+Story: He threw the boss's prized _paper punch_ off the _wooden_ pier into **deep** _water_.
+Note: cf. DEEP (深) and GROPE (探).
+END
+
+START
+Japanese RTK
+Keyword: hill
+Clue:
+Kanji: 丘
+Story: Every Viking **hill** hides a dead chief and his _ax_, buried in the _floor_.
+Note: stroke-wise, it's 斤 and a final 一 (but looks quite different).
+Don't mix up HILLOCK (塚), HILL (丘) and LARGE HILL (阜).
+END
+
+START
+Japanese RTK
+Keyword: point
+Clue:
+Kanji: 岳
+Story: I climbed the _hill_, then the _mountain_, and finally reached the highest **point**.
+Note:
+END
+
+START
+Japanese RTK
+Keyword: soldier
+Clue:
+Kanji: 兵
+Story: A **soldier** who rides up the _hill_ on _animal legs_ is a cavalryman.
+Note:
+END
+
+START
+Japanese RTK
+Keyword: seacoast
+Clue:
+Kanji: 浜
+Story: The _water_ along the entire **seacoast** of Normandy ran red with the blood of thousands of _soldiers_.
+Note:
+END
+
+START
+Japanese RTK
+Keyword:  thread
+Clue:
+Kanji: 糸
+Story:
+Note:
 END
