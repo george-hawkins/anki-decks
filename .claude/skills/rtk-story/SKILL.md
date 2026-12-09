@@ -12,7 +12,7 @@ the keywords of its component primitives, in the deck's own voice. The user
 pastes whatever they like into the deck themselves.
 
 **You only ever write to the terminal.** Never edit `rtk1-v6.md`,
-`primitives.md`, `person.md` or anything else — not to "fix" a neighbouring
+`primitives.md`, `person.md`, `thread.md` or anything else — not to "fix" a neighbouring
 card you noticed, not when the user grumbles at a reply, not when they ask
 whether something *should* change. A question is a question. The deck is
 edited only through `/rtk-caretaker` or when the user asks for a specific
@@ -37,6 +37,10 @@ change in so many words.
   list.
 - `person` (⺅ / 人; `Mr. T`, `人` and `⺅` are accepted too) is a special case:
   see "The _person_ primitive is Mr. T".
+- `thread` (糸; `Spiderman`, `spider-man`, `糸` and `糹` are accepted too) is
+  the other special case: see "The _thread_ primitive is Spiderman". A bare
+  `thread` as the *first* argument is the 糸 card itself (frame 1431, _elbows_
+  and _little_), an ordinary story with no Spiderman in it.
 
 ## Step 1 — ground yourself in the deck
 
@@ -88,13 +92,16 @@ matching `primitives.md` lines. What that output is for:
   flags a keyword/kanji mismatch), point it out and quote it — usually a
   mistyped keyword — and still offer fresh stories.
 - A `PRE-WRITTEN STORIES` section means the stories already exist: see
-  "Pre-written Mr. T stories" below.
+  "Pre-written stories" below.
 - Fall back to `grep -in` over `rtk1-v6.md` only if the script fails to run.
 
-## Pre-written Mr. T stories
+## Pre-written stories
 
-`mr-t-stories.md` at the repo root holds three scored candidates for every
-kanji in which Mr. T plays ⺅, written in bulk. When the script prints a
+Two files at the repo root hold three scored candidates per kanji, written in
+bulk: `mr-t-stories.md` for every kanji in which Mr. T plays ⺅, and
+`spiderman-stories.md` for every kanji in which Spiderman plays 糸. Of the
+first 71 Mr. T cards, 44 came from those candidates (8 verbatim, 36 edited),
+against 18% for stories drafted on the spot. When the script prints a
 `PRE-WRITTEN STORIES` section for the target, **present those instead of
 drafting new ones**, and make the reply indistinguishable from a normal one:
 
@@ -109,9 +116,12 @@ drafting new ones**, and make the reply indistinguishable from a normal one:
 - Read the rest of the script's output anyway. Follow-ups ("variants on",
   "tighten", "more", "snappier") work exactly as they do for freshly written
   stories: you write new lines on the spot, grounded in the same component
-  reports and the Mr. T rules below. "More" means fresh angles, never a
-  re-listing of the block.
-- `mr-t-stories.md` is never edited from here, like everything else.
+  reports and the Mr. T or Spiderman rules below. "More" means fresh angles,
+  never a re-listing of the block.
+- In a `Spiderman/thread` block (a textile keyword) one of the three is a plain
+  `_thread_` definition. Present it in its score order like the others and say
+  nothing about it; the user picks.
+- Neither stories file is ever edited from here, like everything else.
 
 ## The _person_ primitive (人 / ⺅) is Mr. T
 
@@ -170,6 +180,63 @@ need to read the table yourself.
   Mr. T is unmistakably the one the ⺅ points at. Don't bring in a second named
   celebrity who could be mistaken for a primitive.
 
+## The _thread_ primitive (糸) is Spiderman
+
+Heisig calls thread one of the most common primitives in all the kanji, easy
+to put where it doesn't belong and easy to forget where it does, and asks for
+a vivid image each time. The deck casts **Spiderman** for it, the same way it
+casts Mr. T for ⺅. `thread.md` at the repo root is the casting sheet: one row
+per RTK1 kanji in which 糸 stands on its own (63 of them, 46 in one lesson),
+plus the few where it is buried in a named component. Everything in the Mr. T
+section about casting, marking and exclusion applies here too; what follows is
+what differs.
+
+- **The spelling is `_Spiderman_`** (or `_Spiderman's_`): one word, capital S,
+  no hyphen. The user chose it over "Spider-Man" on purpose. Never correct it
+  and never write the hyphenated form.
+- **Who plays the part.** `WHO PLAYS 糸/糹` says `Spiderman`, or `Spiderman or
+  thread` for the fifteen textile keywords (weave, line, cord, cotton, silk …)
+  where a plain definition with `_thread_` can be the strongest story. For
+  those, offer two Spiderman lines and one `_thread_` definition and let the
+  user choose. A story uses one or the other, never both: no "thread" (marked
+  or not) in a Spiderman story, no Spiderman in a `_thread_` story. He plays 糸
+  in every position, with no Venom or Spiderpig variants.
+- **EXCLUDED** here means _fiber_ (羅), _yarn_ (係 孫 懸) or _grandchild_ (遜).
+  幺 _cocoon_ is a different primitive and never Spiderman.
+- **He is the actor, and the web stays in his wrists.** This is the rule that
+  keeps sixty Spiderman cards from blurring into one. What tells 結 from 絡
+  from 縛 is how the *other* component meets the keyword, so that is where the
+  words go. He does ordinary things (darns socks, queues, sits through a
+  meeting) in his own manner: agile, eager, a bit hard up, unable to give his
+  name. The web is written into a story only when the keyword is itself
+  something a web does (weave, spin, tie, entwine, truss, winding, slacken), and
+  even then the act can usually be said without the word ("_Spiderman_ never
+  buys fishing **line**, he just dangles his own in the _spring_").
+- **The toolkit is the films, and only the films.** The user knows him from
+  the movies and vaguely at that. Usable when one of them *is* the link: the
+  red and blue costume and mask, swinging between skyscrapers, climbing, the
+  bite that started it, the secret identity, Aunt May, Mary Jane (the red
+  hair, the upside-down kiss), selling photos of himself to the newspaper, the
+  Green Goblin, Doc Ock and his arms, "friendly neighborhood". Not usable,
+  because the user doesn't know them: J. Jonah Jameson, Venom and the other
+  villains, "with great power comes great responsibility". The best uses tie a
+  prop to the kanji, e.g. the **Green** Goblin for 緑, red and blue mixing to
+  **purple** for 紫.
+- **Cap recurrence, harder than for Mr. T.** Check the `SPIDERMAN SO FAR`
+  list. Any one prop (costume, mask, Aunt May, Mary Jane, the newspaper, a
+  villain, crooks and the police) that already appears in three of the last
+  ten Spiderman cards stays out. Roughly half the stories should use no prop
+  at all.
+- **His scenery and the deck's primitives.** Rule 5's leeway applies: a
+  _wall_ or a _ceiling_ is generic enough to use when Spiderman on it is the
+  point of the image (the deck has "wall" unmarked in eleven stories), but
+  count it as a prop like any other. Names bound tightly to a primitive stay
+  out: _glue_, _needle_, _knot_, _insect_, and _uncle_ too, so Uncle Ben only
+  when he is the link (継: all he left was the _rice_). Don't
+  use another thread keyword of the lesson (tie, twist, fine, end, line)
+  unmarked in a story for a different thread kanji, since those are the kanji
+  most easily confused with this one.
+
 ## Story rules (non-negotiable)
 
 1. **One sentence of about 15 words, 24 at the very most.** A second
@@ -194,6 +261,14 @@ need to read the table yourself.
 5. **The logic forces the components.** From the story alone the learner
    should be able to reconstruct which primitives the kanji contains and
    roughly where. No decorative imagery that could pass for an extra primitive.
+   This is a preference, not a ban: the user accepts the occasional leak when
+   the word makes a much better story (忍's ninja "clinging to the ceiling",
+   屈's "field of combat" were both queried and kept). How much a word matters
+   depends on how tightly it is bound to its primitive. Generic words leak
+   freely in the deck (wall, door, hand, floor, house); _mouth_, _sun_, _water_,
+   _eye_, _tree_, _glue_ and _needle_ almost never appear unmarked, so keep
+   those for when the kanji has them. Never contort a sentence to dodge a
+   generic word, and never flag one.
 6. **The link is inevitable in hindsight.** The components cause, produce or
    define the keyword; they don't merely stand beside it.
 7. **A name binds to its real English sense.** _doubling back_ means retracing
@@ -287,8 +362,9 @@ Exactly this, and nothing else:
 
 1. **A flag line, only if there is something to flag**: which `/` alternative
    you picked and why; a substituted keyword; a binding ⚠ note you obeyed; a
-   scene clash with an existing card; a `person` component the casting sheet
-   says is not Mr. T or is EXCLUDED; a target that already has a story. If none
+   scene clash with an existing card; a `person` or `thread` component the
+   casting sheet says is not Mr. T / Spiderman or is EXCLUDED; a target that
+   already has a story. If none
    applies, start with the story. Never write "nothing to flag", never recite
    which kanji the primitives are, never list cards that turned out *not* to
    clash, never mention component order.

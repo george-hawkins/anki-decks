@@ -17,25 +17,45 @@ For every keyword the script prints, from rtk1-v6.md and primitives.md:
     (field/fields, woman/women, fortune-teller/fortune-telling);
   * matching primitives.md lines;
   * for an unknown component, the nearest established vocabulary.
-A component of 'person' (人/⺅, Mr. T) gets the casting block from
-person.md instead — see SKILL.md.
+A cast primitive — 'person' (人/⺅, played by Mr. T) or 'thread' (糸, played
+by Spiderman) — gets the casting block from its sheet (person.md, thread.md)
+instead — see SKILL.md.
 """
 
 import difflib
 import re
 import sys
 from pathlib import Path
+from typing import NamedTuple
 
 DECK = "rtk1-v6.md"
 PRIMITIVES = "primitives.md"
-PERSON = "person.md"
-STORIES = "mr-t-stories.md"
 FIELD_RE = re.compile(r"(Keyword|Clue|Kanji|Reading|Story|Note|Update):\s*(.*)")
 CJK_RE = re.compile(r"^[㐀-䶿一-鿿豈-﫿]$")
 # a marked primitive span: _x_ (asterisk-glued forms are matched as plain words)
 SPAN_RE = re.compile(r"(?<![\w*])_([^_\n]{1,40})_(?![\w*])")
-PERSON_ALIASES = {"person", "mr t", "mrt", "人", "⺅", "亻"}
-MR_T_RE = re.compile(r"\bMr\.?\s*T\b(?!\w)")
+
+
+class Cast(NamedTuple):
+    """A primitive played by one fixed character in every story."""
+    key: str            # Heisig's name, which is also the plain marked form
+    name: str           # who plays it, as marked in stories
+    glyphs: str         # for messages
+    sheet: str          # casting sheet at the repo root
+    stories: str        # bulk pre-written candidates at the repo root
+    aliases: frozenset  # normalised argument forms that select this cast
+    mention: re.Pattern  # finds the character in a story line
+
+
+CASTS = (
+    Cast("person", "Mr. T", "⺅/人", "person.md", "mr-t-stories.md",
+         frozenset({"person", "mr t", "mrt", "人", "⺅", "亻"}),
+         re.compile(r"\bMr\.?\s*T\b(?!\w)")),
+    Cast("thread", "Spiderman", "糸/糹", "thread.md", "spiderman-stories.md",
+         frozenset({"thread", "spiderman", "spider man", "spidey", "糸", "糹"}),
+         re.compile(r"\bSpider[- ]?man\b|\bSpidey\b", re.IGNORECASE)),
+)
+CAST_BY_KEY = {c.key: c for c in CASTS}
 IRREGULAR = [
     ("woman", "women"), ("man", "men"), ("child", "children"), ("foot", "feet"),
     ("tooth", "teeth"), ("mouse", "mice"), ("leaf", "leaves"), ("knife", "knives"),
@@ -81,15 +101,23 @@ def parse_deck(path):
     return cards
 
 
+def cast_for(term):
+    """The Cast an argument selects ('Mr. T', 'spider-man', '糸' …), or None."""
+    flat = " ".join(w for w in re.split(r"[\s\-_/]+", term.strip().lower().replace(".", "")) if w)
+    return next((c for c in CASTS if flat in c.aliases), None)
+
+
 def parse_person(path):
-    """person.md: the casting table and the 'excluded' list."""
+    """A casting sheet (person.md, thread.md): the table and the 'excluded' list.
+    The Angle column is optional."""
     rows, excluded, in_excluded = [], [], False
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.startswith("## ") and "xclude" in line:
             in_excluded = True
         elif line.startswith("|") and not line.startswith("|---"):
             cells = [c.strip() for c in line.strip().strip("|").split("|")]
-            if len(cells) == 5 and cells[0].isdigit():
+            if len(cells) in (4, 5) and cells[0].isdigit():
+                cells += [""] * (5 - len(cells))
                 rows.append(dict(zip(("frame", "kanji", "keyword", "use", "angle"), cells)))
         elif in_excluded and line.startswith("- ") and ":" in line:
             left, right = line[2:].split(":", 1)
@@ -245,7 +273,7 @@ def report_target(keyword_alts, kanji, cards):
 
 
 def parse_stories(path):
-    """mr-t-stories.md: one dict per '## frame kanji keyword' block."""
+    """A pre-written stories file: one dict per '## frame kanji keyword' block."""
     blocks = []
     for chunk in re.split(r"^## ", path.read_text(encoding="utf-8"), flags=re.M)[1:]:
         head, *lines = chunk.splitlines()
@@ -269,29 +297,32 @@ def parse_stories(path):
 
 def report_prewritten(keyword_alts, kanji):
     """Stories already written in bulk for this target, best score first."""
-    path = find_file(STORIES, required=False)
-    if path is None:
-        return False
     wanted = {normalize(a) for a in keyword_alts}
-    hits = [b for b in parse_stories(path)
-            if normalize(b["keyword"]) in wanted or (kanji and b["kanji"] == kanji)]
-    if not hits:
-        return False
-    hr()
-    for b in hits:
-        print(f"PRE-WRITTEN STORIES ({STORIES}): {b['frame']} {b['kanji']} [{b['keyword']}]")
-        print("  Present these instead of drafting new ones (see the skill's")
-        print("  'Pre-written Mr. T stories' section). Highest score first:")
-        print(f"  components: {b.get('components', '?')}")
-        if b.get("status") == "in deck":
-            print("  ⚠ status: in deck — the deck already holds this story")
-        if b.get("flag"):
-            print(f"  flag: {b['flag']}")
-        ranked = sorted(b["stories"], key=lambda t: -(t[0] if t[0] is not None else -1))
-        for score, story in ranked:
-            print(f"  {score:.2f}  {story}" if score is not None else f"  ----  {story}")
-    print()
-    return True
+    found = False
+    for cast in CASTS:
+        path = find_file(cast.stories, required=False)
+        if path is None:
+            continue
+        hits = [b for b in parse_stories(path)
+                if normalize(b["keyword"]) in wanted or (kanji and b["kanji"] == kanji)]
+        if not hits:
+            continue
+        found = True
+        hr()
+        for b in hits:
+            print(f"PRE-WRITTEN STORIES ({cast.stories}): {b['frame']} {b['kanji']} [{b['keyword']}]")
+            print("  Present these instead of drafting new ones (see the skill's")
+            print("  'Pre-written stories' section). Highest score first:")
+            print(f"  components: {b.get('components', '?')}")
+            if b.get("status") == "in deck":
+                print("  ⚠ status: in deck — the deck already holds this story")
+            if b.get("flag"):
+                print(f"  flag: {b['flag']}")
+            ranked = sorted(b["stories"], key=lambda t: -(t[0] if t[0] is not None else -1))
+            for score, story in ranked:
+                print(f"  {score:.2f}  {story}" if score is not None else f"  ----  {story}")
+        print()
+    return found
 
 
 def report_component(label, alternatives, cards, prim_lines, vocab):
@@ -336,12 +367,12 @@ def report_component(label, alternatives, cards, prim_lines, vocab):
     print()
 
 
-def report_person(keyword_alts, kanji, cards, prim_lines):
+def report_cast(cast, keyword_alts, kanji, cards, prim_lines):
     hr()
-    print("COMPONENT: person  ->  special case, cast from person.md")
-    path = find_file(PERSON, required=False)
+    print(f"COMPONENT: {cast.key}  ->  special case, cast from {cast.sheet}")
+    path = find_file(cast.sheet, required=False)
     if path is None:
-        print("  ⚠ person.md not found — default: Mr. T plays every standalone ⺅/人.")
+        print(f"  ⚠ {cast.sheet} not found — default: {cast.name} plays every standalone {cast.glyphs}.")
         print()
         return
     rows, excluded = parse_person(path)
@@ -355,39 +386,42 @@ def report_person(keyword_alts, kanji, cards, prim_lines):
     rows_hit = [r for r in rows if normalize(r["keyword"]) in wanted or r["kanji"] in kanji_set]
     if excl:
         for component, k, keyword in excl:
-            print(f"  ⚠ EXCLUDED: in {k} [{keyword}] the ⺅ is buried inside the named")
-            print(f"    component _{component}_. Leave Mr. T out and use _{component}_ as")
-            print(f"    the component (re-run with it instead of 'person').")
+            print(f"  ⚠ EXCLUDED: in {k} [{keyword}] the {cast.glyphs} is buried inside the named")
+            print(f"    component _{component}_. Leave {cast.name} out and use _{component}_ as")
+            print(f"    the component (re-run with it instead of '{cast.key}').")
     elif rows_hit:
         for r in rows_hit:
-            print(f"  person.md: frame {r['frame']} {r['kanji']} [{r['keyword']}]")
-            print(f"    WHO PLAYS ⺅: {r['use']}")
-            print(f"    suggested angle (Koohii-derived, optional): {r['angle']}")
+            print(f"  {cast.sheet}: frame {r['frame']} {r['kanji']} [{r['keyword']}]")
+            print(f"    WHO PLAYS {cast.glyphs}: {r['use']}")
+            if r["angle"]:
+                print(f"    suggested angle (Koohii-derived, optional): {r['angle']}")
     else:
-        print("  target not listed in person.md — if ⺅/人 stands on its own, Mr. T")
+        print(f"  target not listed in {cast.sheet} — if {cast.glyphs} stands on its own, {cast.name}")
         print("  plays it; if it is buried inside a named component, use that name.")
     print()
 
-    own = [c for c in cards if normalize(c.get("Keyword", "")) == "person"]
+    own = [c for c in cards if normalize(c.get("Keyword", "")) == cast.key]
     if own:
         print("  DECK CARD for the primitive itself:")
         for c in own:
             print_card(c)
         print()
-    so_far = mentions(cards, [], lambda line: bool(MR_T_RE.search(line)))
+    # '_' is a word char, so the markup would defeat the \b in cast.mention
+    so_far = mentions(cards, [], lambda line: bool(cast.mention.search(line.replace("_", " "))))
+    label = cast.name.upper()
     if so_far:
-        print("  MR. T SO FAR (he should recur; a scene should not):")
+        print(f"  {label} SO FAR (he should recur; a scene should not):")
         for m in so_far:
             print("    " + m)
     else:
-        print("  MR. T SO FAR: no card features him yet.")
-    word = re.compile(r"\bpersons?\b", re.IGNORECASE)
+        print(f"  {label} SO FAR: no card features him yet.")
+    word = re.compile(rf"\b{cast.key}s?\b", re.IGNORECASE)
     marked = mentions(cards, own, lambda line: any(word.search(m.group(1)) for m in SPAN_RE.finditer(line)))
     if marked:
-        print("  _person_ MARKED AS A PRIMITIVE ELSEWHERE:")
+        print(f"  _{cast.key}_ MARKED AS A PRIMITIVE ELSEWHERE:")
         for m in marked:
             print("    " + m)
-    prim_hits = [line.strip() for line in prim_lines if re.search(r"\bperson", line, re.IGNORECASE)]
+    prim_hits = [line.strip() for line in prim_lines if re.search(rf"\b{cast.key}", line, re.IGNORECASE)]
     if prim_hits:
         print("  PRIMITIVES.MD:")
         for line in prim_hits:
@@ -400,7 +434,13 @@ def report_person(keyword_alts, kanji, cards, prim_lines):
 def main():
     args = sys.argv[1:]
     kanji_args = [a for a in args if CJK_RE.match(a)]
-    args = [a for a in args if not CJK_RE.match(a)]
+    # 人 or 糸 is the cast component, not the target kanji, unless it is the only
+    # kanji and either comes first or follows its own keyword ('thread 糸 …')
+    cast_glyphs = [a for a in kanji_args if cast_for(a)]
+    if cast_glyphs and not (len(kanji_args) == 1 and (
+            args[0] == kanji_args[0] or cast_for(args[0]) is cast_for(kanji_args[0]))):
+        kanji_args = [a for a in kanji_args if a not in cast_glyphs[:1]]
+    args = [a for a in args if a not in kanji_args]
     if len(kanji_args) > 1:
         sys.exit(f"error: more than one kanji given: {' '.join(kanji_args)}")
     kanji = kanji_args[0] if kanji_args else None
@@ -421,16 +461,20 @@ def main():
     card = next((c for c in cards if kanji and c.get("Kanji") == kanji), None)
     if card and normalize(card.get("Keyword", "")) != normalize(args[0]):
         keyword_alts, components = [card["Keyword"]], args
-    if normalize(keyword_alts[0]) in PERSON_ALIASES:
+    as_target = cast_for(keyword_alts[0])
+    own = [c for c in cards if normalize(c.get("Keyword", "")) == normalize(keyword_alts[0])]
+    # 'thread elbows little' is the 糸 card itself until it has a story; 人 never gets one
+    if as_target and (as_target.key == "person" or any(has_story(c) for c in own)
+                      or normalize(keyword_alts[0]) != as_target.key):
         print(f"⚠ '{keyword_alts[0]}' is the TARGET keyword here — did you leave the keyword out?")
 
     report_target(keyword_alts, kanji, cards)
     report_prewritten(keyword_alts, kanji)
     for arg in components:
         alts = arg.split("/")
-        if any(normalize(a).replace(".", "") in PERSON_ALIASES or a.strip() in PERSON_ALIASES
-               for a in alts):
-            report_person(keyword_alts, kanji, cards, prim_lines)
+        cast = next((c for c in map(cast_for, alts) if c), None)
+        if cast:
+            report_cast(cast, keyword_alts, kanji, cards, prim_lines)
         else:
             report_component(arg, alts, cards, prim_lines, vocab)
     hr()

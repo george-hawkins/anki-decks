@@ -1,9 +1,9 @@
-"""(Re)write the `score:` line under every candidate in mr-t-stories.md.
+"""(Re)write the `score:` line under every candidate in a stories file.
 
 J ratings are read from existing `score: x (J n)` lines, or from an optional
 ratings file (`<frame> <J1> <J2> <J3>` per line) given as the first argument.
 
-usage: uv run --python 3.14 score.py [ratings.txt]
+usage: uv run --python 3.14 score.py [--cast person|thread] [ratings.txt]
 """
 import json, re, statistics as st, sys
 from _common import STORIES, COEF, score, blocks

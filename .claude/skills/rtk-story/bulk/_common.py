@@ -1,4 +1,6 @@
-"""Shared paths and the surface-feature extractor used by the bulk Mr. T tooling."""
+"""Shared paths and the surface-feature extractor used by the bulk tooling for the
+cast primitives (Mr. T for person, Spiderman for thread). Every script takes
+`--cast person` (the default) or `--cast thread`, parsed here at import."""
 import json, math, re, sys
 from pathlib import Path
 
@@ -6,10 +8,26 @@ HERE = Path(__file__).resolve().parent
 SKILL = HERE.parent
 REPO = SKILL.parents[2]          # .claude/skills/rtk-story/bulk -> repo root
 sys.path.insert(0, str(SKILL))   # for `import ground`
+import ground as g  # noqa: E402
+
 DECK = REPO / "rtk1-v6.md"
-PERSON = REPO / "person.md"
 PRIMS = REPO / "primitives.md"
-STORIES = REPO / "mr-t-stories.md"
+
+
+def _pick_cast():
+    key = "person"
+    if "--cast" in sys.argv:
+        i = sys.argv.index("--cast")
+        key = sys.argv[i + 1]
+        del sys.argv[i:i + 2]
+    if key not in g.CAST_BY_KEY:
+        sys.exit(f"--cast must be one of {sorted(g.CAST_BY_KEY)}")
+    return g.CAST_BY_KEY[key]
+
+
+CAST = _pick_cast()               # ground.Cast: key, name, glyphs, sheet, stories …
+SHEET = REPO / CAST.sheet         # person.md or thread.md
+STORIES = REPO / CAST.stories     # mr-t-stories.md or spiderman-stories.md
 FRAMES_JSON = Path.home() / "git/rtk-frames/rtk1-frames.json"
 COEF = HERE / "coef.json"
 BASE, CAP = 0.18, 0.45           # historical base rate; likelihood mapped to score 1.0
@@ -60,7 +78,7 @@ def score(s, J, coef=None):
 
 
 def blocks(text):
-    """Yield (frame, kanji, keyword, meta, stories) per '## ' block of mr-t-stories.md.
+    """Yield (frame, kanji, keyword, meta, stories) per '## ' block of a stories file.
     stories: list of (story_text, score, J) with score/J None when absent."""
     for b in re.split(r"^## ", text, flags=re.M)[1:]:
         head, *lines = b.splitlines()
