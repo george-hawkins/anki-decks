@@ -1,10 +1,10 @@
-"""Swap better candidates into mr-t-stories.md.
+"""Swap better candidates into a stories file.
 
 Reads a candidates file of `<frame>|<J>|<story>` lines (at most 8 per frame).
 For each frame whose best score is below the threshold, the highest-scoring new
 candidate replaces the block's weakest story if it beats it. Run score.py after.
 
-usage: uv run --python 3.14 replace.py candidates.txt [threshold=0.7]
+usage: uv run --python 3.14 replace.py [--cast person|thread] candidates.txt [threshold=0.7]
 """
 import collections, json, re, sys
 from _common import STORIES, COEF, score
