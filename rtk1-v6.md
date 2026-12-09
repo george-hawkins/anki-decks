@@ -3811,7 +3811,7 @@ END
 START
 Japanese RTK
 Keyword: test
-Clue: not EXAM
+Clue: not EXAM, essay
 Kanji: 試
 Story: In an essay **test**, you are judged on both your choice of _words_ and your writing _style_.
 Note: don't mix up with EXAM (校).
@@ -8209,7 +8209,7 @@ Keyword: window
 Clue:
 Kanji: 窓
 Story: When I looked through the **window** of my girlfriend's _house_, I saw her _(human) legs_ and _elbows_ wrapped around another man; it broke my _heart_.
-Note:
+Note: much later, 穴 (which squashes to 宀 and 儿) is introduced as the keyword HOLE.
 <!--ID: 1791232739857-->
 END
 
@@ -11322,6 +11322,7 @@ Kanji: 塚
 Story: Standing on a small **hillock** of _dirt_ and rock, the _sow crowned_ herself queen of the other farm animals.
 Note: cf. OVERPOWERING (豪).
 The story is similar to Napoleon making himself "president" in Animal Farm.
+Don't mix up HILLOCK (塚), HILL (丘) and LARGE HILL (阜).
 <!--ID: 1794749171691-->
 END
 
@@ -13809,10 +13810,10 @@ END
 START
 Japanese RTK
 Keyword: large hill
-Clue:
+Clue: not HILLOCK or HILL
 Kanji: 阜
 Story: At the top of the **large hill**, the _maestro_ conducts his band of _ten_ musicians.
-Note:
+Note: don't mix up HILLOCK (塚), HILL (丘) and LARGE HILL (阜).
 <!--ID: 1796338811802-->
 END
 
@@ -13921,7 +13922,7 @@ END
 START
 Japanese RTK
 Keyword: exam
-Clue: not TEST
+Clue: not TEST, afterwards
 Kanji: 校
 Story: After the **exam**, we all _mingled_ under the big _tree_ outside, comparing answers.
 Note: don't mix up with TEST (試).
@@ -14047,6 +14048,11 @@ Kanji: 骨
 Story: A **skeleton** is the frame your _flesh_ hangs from.
 Note: 骨 looks like a little robot with a helmet-like head looking right.
 The top (including the _crown_) is a thing in its own right, it's not e.g. a simplified 囟 (like some 田 components). It comes from the archaic Chinese character 冎 (that oddly looks the other way).
+<!--
+Some Japanese fonts have a right-facing glyph for 冎, but many don't and renderers, such as the one in Chrome, use the glyph from a fallback font that does have it (typically the left-facing Chinese form).
+Noto Sans CJK is the Google Android system font that includes all Han variants and can be found here: https://github.com/adobe-fonts/source-han-sans
+Or you can get the one with just the Japanese variants here: https://fonts.google.com/noto/specimen/Noto+Sans+JP
+-->
 Stroke-wise, there are no surprises - the inner box is 丨 and then 一
 <!--ID: 1796573780717-->
 END
@@ -14427,4 +14433,208 @@ Story: The ground _yielded_ beneath my feet and I fell through a _hole_ into a c
 Note: a 2010 addition, we already have the established primitive _cavern_ (庶 minus ⺣).
 Imagine the _cavern_ in 庶 is a maze of twenty or more _caves_, while this is just a single _hole_.
 <!--ID: 1796762021674-->
+END
+
+START
+Japanese RTK
+Keyword: depression
+Clue: sunken area
+Kanji: 窪
+Story: The **depression** was just a _hole_ full of _water_ and overgrown with _ivy_.
+Note:
+<!--ID: 1797364063353-->
+END
+
+START
+Japanese RTK
+Keyword: squeeze
+Clue:
+Kanji: 搾
+Story: Once his assistant had **squeezed** into the box and wiggled her _fingers_ through a _hole_, the magician got out his _saw_.
+Note:
+<!--ID: 1797364063359-->
+END
+
+START
+Japanese RTK
+Keyword: kiln
+Clue:
+Kanji: 窯
+Story: Poke a _hole_ in your clay _sheep_ or it'll explode in the **kiln's** _oven fire_.
+Note:
+<!--ID: 1797364063363-->
+END
+
+START
+Japanese RTK
+Keyword: hard up
+Clue:
+Kanji: 窮
+Story: Once he was a _somebody_, now he's so **hard up** he lives in a _hole_ and shoots rats with a _bow_.
+Note:
+<!--ID: 1797364063367-->
+END
+
+START
+Japanese RTK
+Keyword: grope
+Clue:
+Kanji: 探
+Story: I **groped** around in the _wooden_ drawer and found the _paper punch_ with my _fingers_.
+Note: introduces the kanji component 㓁 meaning _paper punch_ (a HOLE (穴) without its first stroke becomes a thing that makes holes).
+See the note for SEARCH (捜), 探す(さがす) is to search and 探 probably should have got the SEARCH keyword.
+Cf. DEEP (深) and GROPE (探). They're the only jōyō kanji with 㓁, so it might have been better to create a name for the 罙 combination.
+<!--ID: 1797364063369-->
+END
+
+START
+Japanese RTK
+Keyword: deep
+Clue:
+Kanji: 深
+Story: He threw the boss's prized _paper punch_ off the _wooden_ pier into **deep** _water_.
+Note: cf. DEEP (深) and GROPE (探).
+<!--ID: 1797364063396-->
+END
+
+START
+Japanese RTK
+Keyword: hill
+Clue:
+Kanji: 丘
+Story: Every Viking **hill** hides a dead chief and his _ax_, buried in the _floor_.
+Note: stroke-wise, it's 斤 and a final 一 (but looks quite different).
+Don't mix up HILLOCK (塚), HILL (丘) and LARGE HILL (阜).
+<!--ID: 1797364063430-->
+END
+
+START
+Japanese RTK
+Keyword: point
+Clue:
+Kanji: 岳
+Story: I climbed the _hill_, then the _mountain_, and finally reached the highest **point**.
+Note:
+<!--ID: 1797364063463-->
+END
+
+START
+Japanese RTK
+Keyword: soldier
+Clue:
+Kanji: 兵
+Story: A **soldier** who rides up the _hill_ on _animal legs_ is a cavalryman.
+Note:
+<!--ID: 1797364063497-->
+END
+
+START
+Japanese RTK
+Keyword: seacoast
+Clue:
+Kanji: 浜
+Story: The _water_ along the entire **seacoast** of Normandy ran red with the blood of dead _soldiers_.
+Note:
+<!--ID: 1797364063531-->
+END
+
+START
+Japanese RTK
+Keyword:  thread
+Clue:
+Kanji: 糸
+Story: Pull the _little_ **thread** and the doll's _elbow_ bends to a _right angle_.
+Note: 糸 is a thing in its own right even if it looks like 幺 and 小
+Stroke-wise, it's a right-angle (one stroke), _elbow_ and _little_ without a hook.
+<!--ID: 1797364063565-->
+END
+
+START
+Japanese RTK
+Keyword: weave
+Clue:
+Kanji: 織
+Story: _Spiderman_ **weaves** between the skyscrapers playing his own theme tune with a _kazoo_.
+Note:
+<!--ID: 1797364063599-->
+END
+
+START
+Japanese RTK
+Keyword: darning
+Clue:
+Kanji: 繕
+Story: After a day being _virtuous_ and keeping the city safe, _Spiderman's_ outfit needs some **darning**.
+Note:
+<!--ID: 1797364063632-->
+END
+
+START
+Japanese RTK
+Keyword: shrink
+Clue:
+Kanji: 縮
+Story: _Spiderman_ washed his costume at the _inn_ and it **shrank** to the size of a sock.
+Note:
+<!--ID: 1797364063665-->
+END
+
+START
+Japanese RTK
+Keyword: luxuriant
+Clue:
+Kanji: 繁
+Story: _Spiderman's_ idea of _cleverness_ is wearing a **luxuriant** beard over his mask as a disguise.
+Note: cf. CLEVERNESS (敏).
+<!--ID: 1797364063700-->
+END
+
+START
+Japanese RTK
+Keyword: vertical
+Clue:
+Kanji: 縦
+Story: You may only _accompany_ _Spiderman_ if you can climb buildings **vertically**.
+Note:
+<!--ID: 1797364063734-->
+END
+
+START
+Japanese RTK
+Keyword: fine
+Clue:
+Kanji: 緻
+Story: _Spiderman doth_ notice every **fine** detail, which is how he caught the forger.
+Note: cf. DOTH (致)
+<!--ID: 1797364063749-->
+END
+
+START
+Japanese RTK
+Keyword: line
+Clue: not 彳
+Kanji: 線
+Story: With no skyscrapers to swing from, _Spiderman_ has to take the train **line** to the hot _spring_.
+Note: 線 has been there since 1946, but Heisig chose to use _line_ for 彳 (along with _column_ and _going_).
+<!--ID: 1797364063766-->
+END
+
+START
+Japanese RTK
+Keyword: come apart at the seams
+Clue: not SPLIT
+Kanji: 綻
+Story: _Spiderman_ is still _determined_ to catch the bad guys despite his costume **coming apart at the seams**.
+Note: don't mix up with the story for SPLIT (裂).
+<!--ID: 1797364063782-->
+END
+
+START
+Japanese RTK
+Keyword: tighten
+Clue:
+Kanji: 締
+Story: _Spiderman_ **tightens** his necktie before meeting the _sovereign_ of Wakanda.
+Note:
+<!--ID: 1797364063798-->
 END

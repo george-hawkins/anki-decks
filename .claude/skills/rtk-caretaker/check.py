@@ -318,6 +318,7 @@ IRREGULAR = {
     "sang": "sing", "drank": "drink", "drunk": "drink", "sprang": "spring",
     "sprung": "spring", "halves": "half", "calves": "calf", "elves": "elf",
     "selves": "self", "hooves": "hoof", "scarves": "scarf",
+    "shrank": "shrink", "shrunk": "shrink", "shrunken": "shrink",
 }
 SUFFIXES = (
     ("ies", "y"), ("ied", "y"), ("iest", "y"), ("ier", "y"),
