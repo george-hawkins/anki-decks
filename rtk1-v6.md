@@ -4186,7 +4186,7 @@ Japanese RTK
 Keyword: topic
 Clue:
 Kanji: 題
-Story: The exam **topic** sat there, _just so_ at the _head_ of the _page_ - one short line, three hours of misery.
+Story: The **topic** sat there, _just so_ at the _head_ of the _page_ - one short line, three hours of exam misery.
 Note:
 <!--ID: 1786745316989-->
 END
@@ -11138,11 +11138,12 @@ END
 START
 Japanese RTK
 Keyword: sit
-Clue:
+Clue: not SEAT
 Kanji: 座
 Story: The _assembly line_ in the troll's _cave_ has no stools, so the workers **sit** on the _dirt_.
 Note: introduces the non-kanji primitive 从 meaning _assembly line_ (people working in line).
 The skewering vertical becomes the first stroke of 土 (rather than the 一).
+Don't mix up SIT (座) and SEAT (席).
 <!--ID: 1793478759090-->
 END
 
@@ -12951,10 +12952,10 @@ END
 START
 Japanese RTK
 Keyword: seat
-Clue:
+Clue: not SIT
 Kanji: 席
 Story: The **seats** in the _caverns_ are so damp you'll need a _towel_ when you sit on them.
-Note:
+Note: don't mix up SIT (座) and SEAT (席).
 <!--ID: 1795818257085-->
 END
 
@@ -14073,7 +14074,7 @@ Keyword: marrow
 Clue:
 Kanji: 髄
 Story: Each bone of a _skeleton possesses_ a soft _road_ of **marrow** running through it.
-Note:
+Note: cf. FOLLOW (随).
 <!--ID: 1796573780734-->
 END
 
@@ -14637,4 +14638,205 @@ Kanji: 締
 Story: _Spiderman_ **tightens** his necktie before meeting the _sovereign_ of Wakanda.
 Note:
 <!--ID: 1797364063798-->
+END
+
+START
+Japanese RTK
+Keyword: fiber
+Clue:
+Kanji: 維
+Story: _Spiderman_ gets his **fiber** from brown bread _turkey_ sandwiches.
+Note:
+<!--ID: 1797537105531-->
+END
+
+START
+Japanese RTK
+Keyword: gauze
+Clue:
+Kanji: 羅
+Story: The nurse taped **gauze** over my _eye_, and for a week I saw the world through its _fibers_.
+Note:
+<!--ID: 1797537105538-->
+END
+
+START
+Japanese RTK
+Keyword: practice
+Clue:
+Kanji: 練
+Story: _Spiderman_ headed _East_ to **practice** the martial arts.
+Note:
+<!--ID: 1797537105546-->
+END
+
+START
+Japanese RTK
+Keyword: thong
+Clue:
+Kanji: 緒
+Story: Nobody wants to see _Spiderman_ dancing like a _puppet_ wearing nothing but a **thong**.
+Note: 緒 is a cord or strap, such as the Y-shaped thong on a geta (wooden sandals).
+<!--ID: 1797537105548-->
+END
+
+START
+Japanese RTK
+Keyword: continue
+Clue:
+Kanji: 続
+Story: _Spiderman_ had to _sell_ his camera to **continue** paying the rent.
+Note:
+<!--ID: 1797537105563-->
+END
+
+START
+Japanese RTK
+Keyword: picture
+Clue:
+Kanji: 絵
+Story: The only **picture** from my _meeting_ with _Spiderman_ is him hanging upside down.
+Note: this is the only jōyō kanji where _meeting_ is the full 会 rather than just 𠆢 and 一
+<!--ID: 1797537105596-->
+END
+
+START
+Japanese RTK
+Keyword: overall
+Clue:
+Kanji: 統
+Story: _Spiderman_ was _allotted_ the biggest district because **overall**, his arrest rate is the best.
+Note:
+<!--ID: 1797537105630-->
+END
+
+START
+Japanese RTK
+Keyword: strangle
+Clue:
+Kanji: 絞
+Story: _Mingling_ with the crowd after you **strangle** someone may fool the police, but not _Spiderman_.
+Note:
+<!--ID: 1797537105664-->
+END
+
+START
+Japanese RTK
+Keyword: salary
+Clue:
+Kanji: 給
+Story: _Spiderman's_ costume will never _fit_ properly until someone pays him a decent **salary**.
+Note:
+<!--ID: 1797537105698-->
+END
+
+START
+Japanese RTK
+Keyword: entwine
+Clue:
+Kanji: 絡
+Story: _Spiderman_ leaves _each_ gang member **entwined** with the next.
+Note:
+<!--ID: 1797537105731-->
+END
+
+START
+Japanese RTK
+Keyword: tie
+Clue:
+Kanji: 結
+Story: _Spiderman_ **tied** up the graffiti artist and covered him with paint from his own _spray can_.
+Note:
+<!--ID: 1797537105765-->
+END
+
+START
+Japanese RTK
+Keyword: end
+Clue:
+Kanji: 終
+Story: _Spiderman_ can't wait for _winter_ to **end**, his spandex costume is far too thin.
+Note:
+<!--ID: 1797537105800-->
+END
+
+START
+Japanese RTK
+Keyword: class
+Clue:
+Kanji: 級
+Story: All through **class**, the teacher ignored _Spiderman's outstretched hand_.
+Note:
+<!--ID: 1797537105832-->
+END
+
+START
+Japanese RTK
+Keyword: chronicle
+Clue:
+Kanji: 紀
+Story: The worst **Chronicles** of Narnia sequel features _Spiderman_ climbing out of the wardrobe to wrestle a _snake_.
+Note:
+<!--ID: 1797537105867-->
+END
+
+START
+Japanese RTK
+Keyword: crimson
+Clue:
+Kanji: 紅
+Story: _Spiderman_ sat on an _i-beam_ high above the city and watched the sky turn a beautiful **crimson**.
+Note:
+<!--ID: 1797537105900-->
+END
+
+START
+Japanese RTK
+Keyword: settlement
+Clue:
+Kanji: 納
+Story: The surgeon left his son's toy _Spiderman inside_ the patient, and the **settlement** was huge.
+Note:
+<!--ID: 1797537105935-->
+END
+
+START
+Japanese RTK
+Keyword: spinning
+Clue:
+Kanji: 紡
+Story: _Spiderman_ can **spin** a web in any _direction_ you care to point.
+Note:
+<!--ID: 1797537105967-->
+END
+
+START
+Japanese RTK
+Keyword: distract
+Clue:
+Kanji: 紛
+Story: The best _part_ of _Spiderman's_ plan is where he juggles bananas to **distract** the guards.
+Note:
+<!--ID: 1797537105999-->
+END
+
+START
+Japanese RTK
+Keyword: introduce
+Clue:
+Kanji: 紹
+Story: Mary Jane _seduced Spiderman_ with one kiss, before they'd even been properly **introduced**.
+Note:
+<!--ID: 1797537106032-->
+END
+
+START
+Japanese RTK
+Keyword: sutra
+Clue:
+Kanji: 経
+Story: Hanging from the temple ceiling, _Spiderman_ read the **sutra** as it unrolled from its _spool_.
+Note: sutra means thread in Sanskrit.
+Sutras - "ancient Indian religious and philosophical texts."
+<!--ID: 1797537106065-->
 END

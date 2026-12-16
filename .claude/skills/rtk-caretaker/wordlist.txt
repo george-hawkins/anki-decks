@@ -12,6 +12,7 @@ cjkvi
 daiji
 decameron
 gejun
+geta
 hiragana
 ish
 jis
@@ -40,6 +41,7 @@ shakuhachi
 shii
 shish
 skritter
+sutra
 unsquashed
 wanikani
 
