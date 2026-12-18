@@ -14541,7 +14541,7 @@ END
 
 START
 Japanese RTK
-Keyword:  thread
+Keyword: thread
 Clue:
 Kanji: 糸
 Story: Pull the _little_ **thread** and the doll's _elbow_ bends to a _right angle_.
@@ -14839,4 +14839,205 @@ Story: Hanging from the temple ceiling, _Spiderman_ read the **sutra** as it unr
 Note: sutra means thread in Sanskrit.
 Sutras - "ancient Indian religious and philosophical texts."
 <!--ID: 1797537106065-->
+END
+
+START
+Japanese RTK
+Keyword: sire
+Clue: king
+Kanji: 紳
+Story: The _monkey_ bowed and called _Spiderman_ **sire**, as he was clearly the better climber.
+Note:
+<!--ID: 1797635321342-->
+END
+
+START
+Japanese RTK
+Keyword: promise
+Clue:
+Kanji: 約
+Story: Every time _Spiderman_ breaks a **promise**, Aunt May hits him on the head with her _ladle_.
+Note:
+<!--ID: 1797635321352-->
+END
+
+START
+Japanese RTK
+Keyword: dainty
+Clue:
+Kanji: 細
+Story: _Spiderman_ goes for **dainty** girls with _brains_.
+Note:
+<!--ID: 1797635321361-->
+END
+
+START
+Japanese RTK
+Keyword: accumulate
+Clue:
+Kanji: 累
+Story: Beneath the _rice field_, _Spiderman's_ shallow grave just **accumulates** mud and dirt.
+Note: cf. DAINTY (細) and ACCUMULATE (累), they're both 糸 and 田
+<!--ID: 1797635321367-->
+END
+
+START
+Japanese RTK
+Keyword: cord
+Clue:
+Kanji: 索
+Story: _Spiderman_ made the _chapel_ bell ring by swinging on its **cord**, and was asked to leave.
+Note:
+<!--ID: 1797635321385-->
+END
+
+START
+Japanese RTK
+Keyword: general
+Clue: universal / widespread
+Kanji: 総
+Story: _Spiderman_ captured the _hearts_ of the **general** _public_, though not one of them knows his name.
+Note:
+<!--ID: 1797635321417-->
+END
+
+START
+Japanese RTK
+Keyword: cotton
+Clue:
+Kanji: 綿
+Story: _Spiderman_ dries off with a _white_ **cotton** _towel_, but still keeps his mask on.
+Note:
+<!--ID: 1797635321450-->
+END
+
+START
+Japanese RTK
+Keyword: silk
+Clue:
+Kanji: 絹
+Story: _Spiderman_ peels off Mary Jane's **silk** stockings with his _mouth_ and kisses the bare _flesh_ beneath.
+Note:
+<!--ID: 1797635321484-->
+END
+
+START
+Japanese RTK
+Keyword: winding
+Clue:
+Kanji: 繰
+Story: _Spiderman_ moved apartments by **winding** web round all his _furniture_ and dragging it across town.
+Note:
+<!--ID: 1797635321518-->
+END
+
+START
+Japanese RTK
+Keyword: inherit
+Clue:
+Kanji: 継
+Story: _Spiderman_ **inherited** Uncle Ben's _rice_ company and runs board meetings hanging from a _hook_ in the ceiling.
+Note: cf. SEVERANCE (断).
+<!--ID: 1797635321552-->
+END
+
+START
+Japanese RTK
+Keyword: green
+Clue:
+Kanji: 緑
+Story: The **Green** Goblin is reduced to riding a _broom_ and throwing _grains of rice_ at _Spiderman_.
+Note: 緑(みどり)
+<!--ID: 1797635321585-->
+END
+
+START
+Japanese RTK
+Keyword: affinity
+Clue:
+Kanji: 縁
+Story: The _sow_ felt an unfortunate **affinity** for _Spiderman_, and no _broom_ could drive her away.
+Note: affinity - "a natural liking for, or sense of connection with, someone or something."
+<!--ID: 1797635321619-->
+END
+
+START
+Japanese RTK
+Keyword: netting
+Clue:
+Kanji: 網
+Story: _Spiderman_ dropped a _hood_ of **netting** over the bull's _horns_ and let it thrash about until it _perished_.
+Note: stroke-wise, it's 冂, 䒑 and then 亡
+<!--ID: 1797635321652-->
+END
+
+START
+Japanese RTK
+Keyword: tense
+Clue: strained, uneasy
+Kanji: 緊
+Story: Things got **tense** in the harem when the _eunuch_ found _Spiderman_ hiding under one of the beds.
+Note:
+<!--ID: 1797635321688-->
+END
+
+START
+Japanese RTK
+Keyword: purple
+Clue:
+Kanji: 紫
+Story: _Spiderman_ stirred the paint with a _spoon_, stepped in it and left **purple** _footprints_ up the wall.
+Note:
+<!--ID: 1797635321719-->
+END
+
+START
+Japanese RTK
+Keyword: truss
+Clue:
+Kanji: 縛
+Story: _Spiderman_ **trussed** up the _acupuncturist_ before he could stick anything else in him.
+Note: truss - "to tie or bind something tightly."
+<!--ID: 1797635321754-->
+END
+
+START
+Japanese RTK
+Keyword: straw rope
+Clue:
+Kanji: 縄
+Story: The fishmonger sold _Spiderman_ _two eels_ tied together with **straw rope**.
+Note: like TORTOISE (亀), it's PROSPEROUS (昌) with a final ⺃ that strikes through both 日
+Heisig calls this combination plural _eels_.
+<!--ID: 1797635321786-->
+END
+
+START
+Japanese RTK
+Keyword: infancy
+Clue:
+Kanji: 幼
+Story: Moths quietly build up the _power_ needed to fly during their **infancy** inside the _cocoon_.
+Note: introduces the kanji component primitive 幺 meaning _cocoon_ (there's no _little_ thread dangling from the bottom yet).
+<!--ID: 1797635321820-->
+END
+
+START
+Japanese RTK
+Keyword: behind
+Clue:
+Kanji: 後
+Story: Caterpillars march in a _column_, each one **behind** the next, _walking legs_ heading for their _cocoons_.
+Note:
+<!--ID: 1797635321853-->
+END
+
+START
+Japanese RTK
+Keyword: faint
+Clue:
+Kanji: 幽
+Story: On the _mountain_, I found _two cocoons_, each the size of a man, giving off a **faint** eerie glow.
+Note: stroke-wise, it's 丨, two 幺 and then 凵
+<!--ID: 1797635321886-->
 END

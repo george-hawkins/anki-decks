@@ -202,6 +202,9 @@ the part that matters most, so read the cards in scope (`--dump` output, or
    warnings (e.g. 火: don't use plain _fire_) are binding.
 5. **Note ↔ Story.** Notes that contradict the story, or claim something plainly
    wrong about a character. Don't fact-check etymology you are unsure of.
+   "cf. A and B" means "compare A and B" and is fine on either card, even
+   when one of the two is the card itself (累: "cf. DAINTY (細) and
+   ACCUMULATE (累)"). Never flag a cross-reference for naming its own card.
 6. **Grammar and typos — be lenient.** Flag real errors: a missing or repeated
    word, subject/verb disagreement, a mangled clause, the wrong homophone, a
    misspelling. Do **not** flag informal register, comma splices, sentence
